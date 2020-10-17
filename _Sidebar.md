@@ -2,3 +2,4 @@
   * [Instalación](https://github.com/Candle-Games/pestis/wiki/Installation)
   * [Ejecutar](https://github.com/Candle-Games/pestis/wiki/Ejecutar)
   * [GDD (version online)](https://github.com/Candle-Games/pestis/wiki/GDD)
+    * [Escenarios/Mapas](https://github.com/Candle-Games/pestis/wiki/scenery)
