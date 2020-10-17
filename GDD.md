@@ -7,9 +7,9 @@
   - **DOWN**: abajo, bajar escaleras, esconderse
   - **RIGHT**: derecha, avanzar hacia la derecha
   - **LEFT**: izquierda, avanzar hacia la izquierda
-  - **ACTION 1**: interactuar con objetos
-  - **ACTION 2**: correr
-  - **ACTION 3**: comms (menú de comunicaciones)
+  - **ACTION1**: interactuar con objetos
+  - **ACTION2**: correr
+  - **ACTION3**: comms (menú de comunicaciones)
 - Controles del juego
   - **ESC**: menú en juego / pausa
 ### Mapas/Escenarios
