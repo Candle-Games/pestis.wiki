@@ -77,6 +77,15 @@ Requerimientos técnicos básicos:
 
 ### Multiplayer
 
+El modo multijugador permitirá a un segundo jugador controlar el segundo personaje del juego. El juego debe poder
+cambiar entre el modo singleplayer y el modo multiplayer de forma transparente, cuando uno de los jugadores se 
+desconecte o la conectividad con el servidor se pierda, o cuando el jugador desee jugar offline sin consumir los
+datos de su movil.
+
+Para conseguir esto se ha desarrollado una arquitectura como la presentada a continuación.
+
+[[https://github.com/Candle-Games/pestis/wiki/images/client-server-architecture.png|alt=Arquitectura multijugador]]
+
 ## Arte visual
 ### Personajes
 #### Protagonista 1
