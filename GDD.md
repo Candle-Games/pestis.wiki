@@ -3,7 +3,7 @@
 ## Especificaciones y Diseño técnico
 ### Mapas/Escenarios
 Requerimientos técnicos básicos:
-- Los escenarios se mapean en **Tiled**. 
+- Los escenarios se mapean en [**Tiled**](https://www.mapeditor.org/). 
 - El tamaño de tiles en tiled es de **16x16 pixels**. 
 - El videojuego se presentará en **resolución 720p (1280x720)**. 
 - La pantalla de juego ocupa **80x45 tiles** en tiled.
