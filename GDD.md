@@ -4,10 +4,17 @@
 
 ### Concepto
 Pestis es una aventura gráfica desarrollada un ambiente de terror.
-<aqui se pueden describir los 2 primeros "minutos" de juego>
+
+En ella, nos meteremos en la piel de un par de niños que se ven forzados a escapar de numerosos monstruos, entre ellos un *cambiaformas* que se cuela en su habitación una noche...# 
 
 ### Resumen de las mecánicas base
-_-Mecanicas principales y distintivas-_
+
+* **Escondite**: Ciertas zonas del escenario permitirán al jugador esconderse del monstruo de la zona en la que se encuentre. De esta forma, deberá encontrar una forma de avanzar poco a poco, y siempre buscando escondites para evitar perder.
+* **Chat por señales**: Habrá, a modo de única forma de comunicación, 4 o 5 “gestos”, como “avanza”, “cuidado”, “me sigue el monstruo” ...
+* **Linterna del Miedo**: Indica el nivel de “cordura” (al ser un niño, nivel de “miedo”). Según se vaya llenando, el audio comenzará a engañarnos, sonando el monstruo en zonas en las que no está, pudiendo llevar al jugador en dirección al “monstruo”. Con el Miedo al máximo, el niño no podrá correr, y habrá una posibilidad de que se asuste y grite si se encuentra escondido. 
+* **Iluminación**: Algunos enemigos pueden ver la luz de la linterna mejor que al propio jugador, de tal forma que el jugador se verá obligado a ir a oscuras en tramos del juego cercanos al monstruo. 
+* **Muertes**: Cada vez que el jugador muera, habrá un temporizador variable que el jugador no verá, tras lo cual aparecerá un screamer de algún tipo. 
+* **Zonas poco accesibles**: El jugador podrá acceder a zonas a las que ciertos monstruos no podrán acceder, para escapar de ellos (tales como grietas en paredes, resquicios en barricadas...).
 
 ### Plataformas
 - PC/Mac (navegador web)
@@ -15,16 +22,47 @@ _-Mecanicas principales y distintivas-_
 - Movil (navegador web)
 
 ### Influencias
+* **Fran Bow**: Aventura gráfica 2D de resolución de puzzles, con temática de terror e historia por capítulos.
+https://store.steampowered.com/app/362680/Fran_Bow/
+
+* **Gnarled Hag**: Juego de "encuentra la salida", en 2D, con temática de terror e historia simple.
+https://pompasaur.itch.io/gnarled-hag
+
+* **Creepy Tale**: Juego de "encuentra la salida", en 2D, con temática deterror y elementos de plataformeo.
+https://store.steampowered.com/app/1224020/Creepy_Tale/
 
 ## Modelo de negocio y formas de monetización
-_-Aqui se describe el modelo del negocio y las formas de monetización-_
+
+El juego final constará de diez episodios, de los cuales, los dos primeros (y el tutorial) se podrán descargar gratis. Sin embargo, se deberán comprar el resto de episodios (por separado o en packs), de forma parecida a los juegos de Telltale.
 
 ## Historia y Gameplay
 
-_-Resumen breve de la historia-_
+Dos niños deberán escapar de una ciudad asolada por la peste negra, ayudados por un doctor. Por el camino descubrirán qué ha llevado a un grupo de monstruos, liderados por un demonio, a asolar la ciudad, y las oscuras causas de esta enfermedad.
 
 ### Historia
 _-Aqui va la historia con el mayor nivel de detalle posible-_
+#### Tutorial
+_-historia del tutorial-_
+#### Capítulo 1
+_-historia del capítulo 1-_
+#### Capítulo 2
+_-historia del capítulo 2-_
+#### Capítulo 3
+_-historia del capítulo 3-_
+#### Capítulo 4
+_-historia del capítulo 4-_
+#### Capítulo 5
+_-historia del capítulo 5-_
+#### Capítulo 6
+_-historia del capítulo 6-_
+#### Capítulo 7
+_-historia del capítulo 7-_
+#### Capítulo 8
+_-historia del capítulo 8-_
+#### Capítulo 9
+_-historia del capítulo 9-_
+#### Capítulo 10
+_-historia del capítulo 10-_
 
 ### Personajes
 #### Protagonista 1
