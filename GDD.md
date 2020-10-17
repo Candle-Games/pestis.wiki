@@ -69,8 +69,22 @@ _-historia del capítulo 10-_
 _-descripción del protagonista 1-_
 #### Protagonista 2
 _-descripción del protagonista 2-_
-#### Enemigo 1
-_-descripción del enemigo 1-_
+#### Cambiaformas
+Este enemigo perseguirá a los dos protagonistas en las afueras de la ciudad. Adoptará, según la situación, cuatro aspectos distintos, con diferentes características:
+##### *Sombra*
+Forma que usará de transición entre la forma *Cara*, la que más usa, y su forma *Esqueleto*. La utilizará para no llamar la atención, ya que es translúcida, aunque no podrá atacar al jugador usando esta forma. El punto débil de esta transformación es su escasa velocidad. Los ojos tendrán un color morado muy claro, casi blanco.
+##### *Cara*
+En esta forma, el monstruo tendrá unas manos muy largas que alargará en dirección al jugador cuando se acerque un poco a él. Caminará “enchepado”, moviendo la cabeza hacia arriba y abajo, tanto para andar o para perseguir a los jugadores. 
+La nariz asomará un poco, y en el momento que detecte al protagonista (animación de correr), una sonrisa alargada y antinatural asomará a la altura de los ojos.  
+Lo único visible serán las manos, acabadas en dedos alargados y la cara (de un morado muy claro) semitapada por una capa negra que tapa el resto de su cuerpo. Es la forma más recurrente del Cambiaformas, y con la que más cómodo se siente.
+##### *Niño*
+En esta forma, el monstruo se desplazará lento, con un andar torpe. Podrá seguir al jugador aunque atraviese resquicios por los que los monstruos de tamaño normal no lo pueden seguir.
+No será capaz de mantener esta forma durante mucho tiempo, y cada cierto tiempo tendrá una posibilidad de adoptar esta forma desde la forma *Caras*. También usará esta forma para seguir al jugador si este ha pasado por una abertura muy pequeña (entre 10 y 20 segundos después de que el jugador haya pasado). 
+En cuanto a sudescripción física, se trata de un niño con colmillos prominentes y garras, además de enormes ojos. La ropa es irrelevante, pero la cara tendrá el mismo tono morado claro que la de la forma “Caras”.
+##### *Esqueleto*
+La forma más peligrosa del monstruo es prácticamente un esqueleto con piel, que siempre sonreirá, enseñando unos dientes muy alargados, y con unos ojos brillando en rojo. A diferencia de la forma del niño, esta forma requerirá pasar primero por la forma Sombra (y estar 5 segundos en ella). 
+Sus ojos brillan en la oscuridad, y tendrá un rango de visión mucho más largo que el resto de formas, viendo al jugador desde fuera de la pantalla de visión, y siendo además capaz de ver ligeramente en la oscuridad, pudiendo detectar al jugador si se encuentra muy cerca (aunque esté a oscuras), y verá también al jugador si tiene la linterna encendida (aunque esté escondido). 
+
 #### Enemigo 2
 _-descripción del enemigo 2-_
 
