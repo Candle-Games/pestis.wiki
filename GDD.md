@@ -68,10 +68,11 @@ _-historia del capítulo 9-_
 _-historia del capítulo 10-_
 
 ### Personajes
-#### Protagonista 1
-_-descripción del protagonista 1-_
+#### Protagonistas 1
+Niño (o niña) asustadizo, pobre, que (desde mitad del tutorial) siempre lleva encima una linterna que, aparte de aportar visión, indica el nivel de miedo del personaje. Sus enormes ojos, linterna, y la mochila que cuelga de su cinturón (sobre la que siempre tendrá una mano) son sus elementos más destacables, además de su ropa en tonos de rojo.
+
 #### Protagonista 2
-_-descripción del protagonista 2-_
+Es como el protagonista 1, pero en azul
 
 #### Cambiaformas
 Este enemigo perseguirá a los dos protagonistas en las afueras de la ciudad. Adoptará, según la situación, cuatro aspectos distintos, con diferentes características:
@@ -110,6 +111,12 @@ Los jugadores podrán abrir y cerrar puertas. Cerradas, les impedirán avanzar o
 Los jugadores podrán recoger objetos que necesiten para avanzar si interactúan con ellos. De esta forma, los guardarán en un inventario compartido, pudiendo cualquiera de ellos utilizar todos los objetos almacenados para avanzar en la historia.
 #### **Interacciones con el entorno: Puertas frontales y grietas**
 Los jugadores podrán interactuar con grietas y puertas para acceder a zonas a las que algunos enemigos no pueden acceder, cambiando de zona de juego (pasando al interior de una casa, una cueva...). Estas puertas estarán siempre cerradas y no dejarán pasar la luz.
+#### **Interacciones con enemigos: Miedo**
+Los jugadores jugadores, al verse expuestos a los monstruos, verán aumentar el mivel de miedo de su personaje (el nivel aumenta más rápido cuando huye que cuando se esconde cerca de un enemigo, y a su vez, cuando se esconde cerca de un enemigo aumenta más que en la oscuridad).
+#### **Interacciones con enemigos: Sonido**
+Los jugadores jugadores podrán escuchar a todos los enemigos, que harán distintos tipos de sonidos (en función del monstruo), lo que le indicará al jugador cuándo debe esconderse.
+#### **Interacciones con enemigos: Linterna del Miedo**
+Los jugadores jugadores poseen un nivel de Miedo, que indicará la Linterna del Miedo, iluminando cada vez menos. Sin embargo, ese no es el único efecto de que aumente el nivel del Miedo. Si el jugador tiene el nivel de miedo suficientemente alto, escuchará a los enemigos en sitios en los que no están (hay una pequeña posibilidad de que grite aleatoriamente si se acerca al límite), y si llega al límite, recuperará algo del nivel quedándose inmediatamente quieto.
 
 ## Especificaciones y Diseño
 ### Controles
