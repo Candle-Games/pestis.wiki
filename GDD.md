@@ -72,6 +72,7 @@ _-historia del capítulo 10-_
 _-descripción del protagonista 1-_
 #### Protagonista 2
 _-descripción del protagonista 2-_
+
 #### Cambiaformas
 Este enemigo perseguirá a los dos protagonistas en las afueras de la ciudad. Adoptará, según la situación, cuatro aspectos distintos, con diferentes características:
 ##### *Sombra*
@@ -88,8 +89,8 @@ En cuanto a sudescripción física, se trata de un niño con colmillos prominent
 La forma más peligrosa del monstruo es prácticamente un esqueleto con piel, que siempre sonreirá, enseñando unos dientes muy alargados, y con unos ojos brillando en rojo. A diferencia de la forma del niño, esta forma requerirá pasar primero por la forma Sombra (y estar 5 segundos en ella). 
 Sus ojos brillan en la oscuridad, y tendrá un rango de visión mucho más largo que el resto de formas, viendo al jugador desde fuera de la pantalla de visión, y siendo además capaz de ver ligeramente en la oscuridad, pudiendo detectar al jugador si se encuentra muy cerca (aunque esté a oscuras), y verá también al jugador si tiene la linterna encendida (aunque esté escondido). 
 
-#### Enemigo 2
-_-descripción del enemigo 2-_
+#### Demonio (Tutorial)
+Este enemigo se dedicará a bajar nuestra cordura apareciendo mirando tras las ventanas, apareciendo con una muy baja frecuencia para aumentar en gran medida el nivel de miedo. En este punto, el demonio no tendrá animación de movimiento, más allá de un posible breve parpadeo. El físico que el jugador percibirá será su cara, enormes colmillos y sus cuernos, con unos ojos amarillos que destacan sobre su cara roja.
 
 ### Gameplay
 _-aqui van todas las mecanicas del juego-_
