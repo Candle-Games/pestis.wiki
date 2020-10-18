@@ -5,7 +5,7 @@
 ### Concepto
 Pestis es una aventura gráfica desarrollada un ambiente de terror.
 
-En ella, nos meteremos en la piel de un par de niños que se ven forzados a escapar de numerosos monstruos, entre ellos un *cambiaformas* que se cuela en su habitación una noche...# 
+En ella, nos meteremos en la piel de un par de niños que se ven forzados a escapar de numerosos monstruos, entre ellos un *cambiaformas* que se cuela en su habitación una noche... 
 
 ### Resumen de las mecánicas base
 
@@ -43,6 +43,9 @@ Dos niños deberán escapar de una ciudad asolada por la peste negra, ayudados p
 _-Aqui va la historia con el mayor nivel de detalle posible-_
 #### Tutorial
 _-historia del tutorial-_
+[CINEMÁTICA] Dos niños vuelven a su casa, en las afueras de la ciudad (X), viéndose de fondo dos linternas sobre una mesa. Siguiente viñeta: (recuerdo) Los niños en la cama son tranquilizados por su padre, que les dice que son "linternas especiales, que siempre les ayudarán a ver los peligros". Siguiente viñeta: Los niños abren una puerta (linterna en mano) y en el fondo de una estancia a oscuras aparecen dos adultos tumbados en una cama. Siguiente viñeta: los niños alimentan a sus padres. Siguiente viñeta: Los niños lloran en la cama de su habitación (ventana de fondo, aparece el demonio sonriendo)[FIN]
+
+Un niño pregunta que qué era lo de la ventana, y el otro le responde que deberían ir a comprobar si sus padres están bien. Se libera el movimiento y deberán recoger las linternas de la planta baja para ir a la habitación de sus padres, ya que ya es de noche. Tras llegar a la habitación de sus padres, se escucha un gruñido, y se tienen que esconder en 5 seg. Aparece el *cambiaformas* y mata a los padres en una cinemática. Los niños deberán esquivarlo por toda la casa para salir de la misma. [FIN DEL EPISODIO] 
 #### Capítulo 1
 _-historia del capítulo 1-_
 #### Capítulo 2
@@ -90,6 +93,14 @@ _-descripción del enemigo 2-_
 
 ### Gameplay
 _-aqui van todas las mecanicas del juego-_
+#### **Multijugador: Comunicaciones**
+En el modo multijugador, los jugadores dispondrán de una serie de gestos con el fin de comunicarse y avisar al otro jugador de peligros:
+* **Cuidado!** avisará de algún peligro cercano
+* **Ayuda!** avisará de que el jugador se encuentra en problemas con algún monstruo
+* **Yo haré de cebo!** avisará de que el jugador intentará atraer la atención de algún enemigo para que su compañero resuelva algún puzle
+* **Ven!** avisará de que el jugador necesita que el otro jugador vaya a su posición
+#### **Multijugador: Inventario**
+En el modo multijugador, los jugadores dispondrán de un inventario compartido, de tal forma que lo que recoja cualquiera de los jugadores podrá ser utilizado por cualquiera de ellos, de forma que se eviten problemas con los objetos clave en los puzles
 
 ## Especificaciones y Diseño
 ### Controles
