@@ -101,6 +101,14 @@ En el modo multijugador, los jugadores dispondrán de una serie de gestos con el
 * **Ven!** avisará de que el jugador necesita que el otro jugador vaya a su posición
 #### **Multijugador: Inventario**
 En el modo multijugador, los jugadores dispondrán de un inventario compartido, de tal forma que lo que recoja cualquiera de los jugadores podrá ser utilizado por cualquiera de ellos, de forma que se eviten problemas con los objetos clave en los puzles
+#### **Interacciones con el entorno: Luces**
+Los jugadores podrán encender y apagar luces, que les servirán, tanto para avanzar con los puzles como para evitar ser detectados al usar la linterna (o, simplemente para ver mejor).
+#### **Interacciones con el entorno: Puertas laterales**
+Los jugadores podrán abrir y cerrar puertas. Cerradas, les impedirán avanzar o ver la habitación contigua, y la luz tampoco podrá iluminar a través de la puerta.
+#### **Interacciones con el entorno: Objetos clave**
+Los jugadores podrán recoger objetos que necesiten para avanzar si interactúan con ellos. De esta forma, los guardarán en un inventario compartido, pudiendo cualquiera de ellos utilizar todos los objetos almacenados para avanzar en la historia.
+#### **Interacciones con el entorno: Puertas frontales y grietas**
+Los jugadores podrán interactuar con grietas y puertas para acceder a zonas a las que algunos enemigos no pueden acceder, cambiando de zona de juego (pasando al interior de una casa, una cueva...). Estas puertas estarán siempre cerradas y no dejarán pasar la luz.
 
 ## Especificaciones y Diseño
 ### Controles
