@@ -138,6 +138,35 @@ Para conseguir esto se ha desarrollado una arquitectura como la presentada a con
 
 [[https://github.com/Candle-Games/pestis/wiki/images/client-server-architecture.png|alt=Arquitectura multijugador]]
 
+#### Mensajes del sistema de comunicaciones
+
+* Evento **Input**: emitido por el input-system, recibido por el game-enginge, representa la entrada del usuario
+
+Representado como un Integer de javascript (64 bits) en el que el byte menos significativo contiene flags de comandos
+tipo switch (0 - no activo, 1 - activo) para teclas y similares, y el byte mas significativo para comandos sin estado.
+
+```
+0 0 0 0 0 0 0 0 X 0 0 0 0 0 0 0 
+--------------- | | | | | | | --> UP
+      |         | | | | | | ----> DOWN
+      |         | | | | | ------> LEFT
+      |         | | | | --------> RIGHT
+      |         | | | ----------> ACTION1
+      |         | | ------------> ACTION2
+      |         | --------------> ACTION3
+      |         ----------------> ** no usado **
+      --------------------------> Comandos
+```
+
+* Evento **GameState**: emitido por el game-engine, recibido por el input system, representa el estado actual de la partida 
+
+Se representa como un ArrayBuffer de UInt8Array de javascript (n x 8 bits) que contiene una lista de definiciones de estado
+de distintos elementos del videojuego. Puede contener el estado completo o parcial de la partida en cualquier momento
+del tiempo. Normalmente en el arranque de la partida se enviará el estado completo y posteriormente tan solo actualizaciones 
+del estado del juego, con el objetivo de que otros sistemas como el render-system representen el estado del juego actual.
+
+
+
 ## Arte visual
 ### Personajes
 #### Protagonista 1
