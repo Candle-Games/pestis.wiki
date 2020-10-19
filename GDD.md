@@ -3,7 +3,7 @@
 ## Visión general
 
 ### Concepto
-Pestis es una aventura gráfica con elementos de terror.
+Pestis es un juego de plataformas y puzles en scroll lateral con elementos de terror.
 
 En ella, nos meteremos en la piel de un par de niños que se ven forzados a escapar de numerosos monstruos, entre ellos un *cambiaformas* que se cuela en su habitación una noche... 
 
