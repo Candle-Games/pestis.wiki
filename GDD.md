@@ -88,10 +88,14 @@ No será capaz de mantener esta forma durante mucho tiempo, y cada cierto tiempo
 En cuanto a sudescripción física, se trata de un niño con colmillos prominentes y garras, además de enormes ojos. La ropa es irrelevante, pero la cara tendrá el mismo tono morado claro que la de la forma “Caras”.
 ##### *Esqueleto*
 La forma más peligrosa del monstruo es prácticamente un esqueleto con piel, que siempre sonreirá, enseñando unos dientes muy alargados, y con unos ojos brillando en rojo. A diferencia de la forma del niño, esta forma requerirá pasar primero por la forma Sombra (y estar 5 segundos en ella). 
-Sus ojos brillan en la oscuridad, y tendrá un rango de visión mucho más largo que el resto de formas, viendo al jugador desde fuera de la pantalla de visión, y siendo además capaz de ver ligeramente en la oscuridad, pudiendo detectar al jugador si se encuentra muy cerca (aunque esté a oscuras), y verá también al jugador si tiene la linterna encendida (aunque esté escondido). 
+Sus ojos brillan en la oscuridad, y tendrá un rango de visión mucho más largo que el resto de formas, viendo al jugador desde fuera de la pantalla de visión, y siendo además capaz de ver ligeramente en la oscuridad, pudiendo detectar al jugador si se encuentra muy cerca (aunque esté a oscuras), y verá también al jugador si tiene la linterna encendida (aunque esté escondido). Sus movimientos serán muy exagerados, andando con grandes zancadas, y moviendo los brazos de forma exagerada.
 
 #### Demonio (Tutorial)
 Este enemigo se dedicará a bajar nuestra cordura apareciendo mirando tras las ventanas, apareciendo con una muy baja frecuencia para aumentar en gran medida el nivel de miedo. En este punto, el demonio no tendrá animación de movimiento, más allá de un posible breve parpadeo. El físico que el jugador percibirá será su cara, enormes colmillos y sus cuernos, con unos ojos amarillos que destacan sobre su cara roja.
+
+#### Cuervos
+Este enemigo aparecerá a lo largo de todo el juego en zonas altas o abiertas, pudiendo llegar a acumularse varios en una misma zona. Verlos o esconderse de ellos no influirá en el nivel de miedo del protagonista, pero ser atrapado por uno le subirá de forma considerable el nivel de miedo, y lo dejará quieto un breve periodo de tiempo.
+Tendrán 3 posibles formas: Un cuervo con un ojo colgando, un cuervo "normal" (sin ninguna deformidad aparente), y un cuervo con las tripas colgando. Se desplazarán volando, aunque podrán posarse en el suelo, y seguirán al jugador por grietas y puertas abiertas, pero no podrán abrirlas, volviendo a su punto de respawn en el caso de no poder alcanzar al jugador.
 
 ### Gameplay
 _-aqui van todas las mecanicas del juego-_
