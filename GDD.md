@@ -1,19 +1,95 @@
 # Pestis (codename) Game Design Document
 
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+- [Visión general](#visi%C3%B3n-general)
+  - [Concepto](#concepto)
+  - [Resumen de las mecánicas base](#resumen-de-las-mec%C3%A1nicas-base)
+  - [Plataformas](#plataformas)
+  - [Influencias](#influencias)
+- [Modelo de negocio y formas de monetización](#modelo-de-negocio-y-formas-de-monetizaci%C3%B3n)
+- [Historia y Gameplay](#historia-y-gameplay)
+  - [Historia](#historia)
+    - [Tutorial](#tutorial)
+    - [Capítulo 1](#cap%C3%ADtulo-1)
+    - [Capítulo 2](#cap%C3%ADtulo-2)
+    - [Capítulo 3](#cap%C3%ADtulo-3)
+    - [Capítulo 4](#cap%C3%ADtulo-4)
+    - [Capítulo 5](#cap%C3%ADtulo-5)
+    - [Capítulo 6](#cap%C3%ADtulo-6)
+    - [Capítulo 7](#cap%C3%ADtulo-7)
+    - [Capítulo 8](#cap%C3%ADtulo-8)
+    - [Capítulo 9](#cap%C3%ADtulo-9)
+    - [Capítulo 10](#cap%C3%ADtulo-10)
+  - [Personajes](#personajes)
+    - [Protagonistas 1](#protagonistas-1)
+    - [Protagonista 2](#protagonista-2)
+    - [Cambiaformas](#cambiaformas)
+      - [*Sombra*](#sombra)
+      - [*Cara*](#cara)
+      - [*Niño*](#ni%C3%B1o)
+      - [*Esqueleto*](#esqueleto)
+    - [Demonio (Tutorial)](#demonio-tutorial)
+    - [Cuervos](#cuervos)
+  - [Gameplay](#gameplay)
+    - [**Multijugador: Comunicaciones**](#multijugador-comunicaciones)
+    - [**Multijugador: Inventario**](#multijugador-inventario)
+    - [**Interacciones con el entorno: Luces**](#interacciones-con-el-entorno-luces)
+    - [**Interacciones con el entorno: Puertas laterales**](#interacciones-con-el-entorno-puertas-laterales)
+    - [**Interacciones con el entorno: Objetos clave**](#interacciones-con-el-entorno-objetos-clave)
+    - [**Interacciones con el entorno: Puertas frontales y grietas**](#interacciones-con-el-entorno-puertas-frontales-y-grietas)
+    - [**Interacciones con enemigos: Miedo**](#interacciones-con-enemigos-miedo)
+    - [**Interacciones con enemigos: Sonido**](#interacciones-con-enemigos-sonido)
+    - [**Interacciones con enemigos: Linterna del Miedo**](#interacciones-con-enemigos-linterna-del-miedo)
+    - [**Interacciones con enemigos: Tiempo de Reacción**](#interacciones-con-enemigos-tiempo-de-reacci%C3%B3n)
+- [Especificaciones y Diseño](#especificaciones-y-dise%C3%B1o)
+  - [Controles](#controles)
+    - [In game](#in-game)
+    - [En los menús](#en-los-men%C3%BAs)
+  - [Mapas/Escenarios](#mapasescenarios)
+  - [Multiplayer](#multiplayer)
+    - [Mensajes del sistema de comunicaciones](#mensajes-del-sistema-de-comunicaciones)
+- [Arte visual](#arte-visual)
+  - [Personajes](#personajes-1)
+    - [Protagonista 1](#protagonista-1)
+    - [Protagonista 2](#protagonista-2-1)
+    - [Enemigo 1](#enemigo-1)
+    - [Enemigo 2](#enemigo-2)
+  - [Escenarios/Mapas](#escenariosmapas)
+  - [Mapa 1](#mapa-1)
+  - [Mapa 2](#mapa-2)
+  - [Props](#props)
+- [Arte sonoro](#arte-sonoro)
+  - [Main theme](#main-theme)
+  - [Banda sonora](#banda-sonora)
+  - [Efectos de sonido](#efectos-de-sonido)
+- [UX/UI](#uxui)
+  - [Esquema de Navegación](#esquema-de-navegaci%C3%B3n)
+  - [Pantallas e interfaces de usuario](#pantallas-e-interfaces-de-usuario)
+    - [Boot/splash screens](#bootsplash-screens)
+    - [Pantalla Menu principal](#pantalla-menu-principal)
+    - [Pantalla de configuración](#pantalla-de-configuraci%C3%B3n)
+    - [Pantalla de Créditos](#pantalla-de-cr%C3%A9ditos)
+  - [Esquemas de control](#esquemas-de-control)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ## Visión general
 
 ### Concepto
 Pestis es un juego de plataformas y puzles en scroll lateral con elementos de terror.
 
-En ella, nos meteremos en la piel de un par de niños que se ven forzados a escapar de numerosos monstruos, entre ellos un *cambiaformas* que se cuela en su habitación una noche... 
+En ella, nos meteremos en la piel de un par de niños que se ven forzados a escapar de numerosos monstruos, entre ellos un *cambiaformas* que se cuela en su habitación una noche...
 
 ### Resumen de las mecánicas base
 
 * **Escondite**: Ciertas zonas del escenario permitirán al jugador esconderse del monstruo de la zona en la que se encuentre. De esta forma, deberá encontrar una forma de avanzar poco a poco, y siempre buscando escondites para evitar perder.
 * **Chat por señales**: Habrá, a modo de única forma de comunicación, 4 o 5 “gestos”, como “avanza”, “cuidado”, “me sigue el monstruo” ...
-* **Linterna del Miedo**: Indica el nivel de “cordura” (al ser un niño, nivel de “miedo”). Según se vaya llenando, el audio comenzará a engañarnos, sonando el monstruo en zonas en las que no está, pudiendo llevar al jugador en dirección al “monstruo”. Con el Miedo al máximo, el niño no podrá correr, y habrá una posibilidad de que se asuste y grite si se encuentra escondido. 
-* **Iluminación**: Algunos enemigos pueden ver la luz de la linterna mejor que al propio jugador, de tal forma que el jugador se verá obligado a ir a oscuras en tramos del juego cercanos al monstruo. 
-* **Muertes**: Cada vez que el jugador muera, habrá un temporizador variable que el jugador no verá, tras lo cual aparecerá un screamer de algún tipo. 
+* **Linterna del Miedo**: Indica el nivel de “cordura” (al ser un niño, nivel de “miedo”). Según se vaya llenando, el audio comenzará a engañarnos, sonando el monstruo en zonas en las que no está, pudiendo llevar al jugador en dirección al “monstruo”. Con el Miedo al máximo, el niño no podrá correr, y habrá una posibilidad de que se asuste y grite si se encuentra escondido.
+* **Iluminación**: Algunos enemigos pueden ver la luz de la linterna mejor que al propio jugador, de tal forma que el jugador se verá obligado a ir a oscuras en tramos del juego cercanos al monstruo.
+* **Muertes**: Cada vez que el jugador muera, habrá un temporizador variable que el jugador no verá, tras lo cual aparecerá un screamer de algún tipo.
 * **Zonas poco accesibles**: El jugador podrá acceder a zonas a las que ciertos monstruos no podrán acceder, para escapar de ellos (tales como grietas en paredes, resquicios en barricadas...).
 
 ### Plataformas
@@ -45,7 +121,7 @@ _-Aqui va la historia con el mayor nivel de detalle posible-_
 _-historia del tutorial-_
 [CINEMÁTICA] Dos niños vuelven a su casa, en las afueras de la ciudad (X), viéndose de fondo dos linternas sobre una mesa. Siguiente viñeta: (recuerdo) Los niños en la cama son tranquilizados por su padre, que les dice que son "linternas especiales, que siempre les ayudarán a ver los peligros". Siguiente viñeta: Los niños abren una puerta (linterna en mano) y en el fondo de una estancia a oscuras aparecen dos adultos tumbados en una cama. Siguiente viñeta: los niños alimentan a sus padres. Siguiente viñeta: Los niños lloran en la cama de su habitación (ventana de fondo, aparece el demonio sonriendo)[FIN]
 
-Un niño pregunta que qué era lo de la ventana, y el otro le responde que deberían ir a comprobar si sus padres están bien. Se libera el movimiento y deberán recoger las linternas de la planta baja para ir a la habitación de sus padres, ya que ya es de noche. Tras llegar a la habitación de sus padres, se escucha un gruñido, y se tienen que esconder en 5 seg. Aparece el *cambiaformas* y mata a los padres en una cinemática. Los niños deberán esquivarlo por toda la casa para salir de la misma. [FIN DEL EPISODIO] 
+Un niño pregunta que qué era lo de la ventana, y el otro le responde que deberían ir a comprobar si sus padres están bien. Se libera el movimiento y deberán recoger las linternas de la planta baja para ir a la habitación de sus padres, ya que ya es de noche. Tras llegar a la habitación de sus padres, se escucha un gruñido, y se tienen que esconder en 5 seg. Aparece el *cambiaformas* y mata a los padres en una cinemática. Los niños deberán esquivarlo por toda la casa para salir de la misma. [FIN DEL EPISODIO]
 #### Capítulo 1
 _-historia del capítulo 1-_
 #### Capítulo 2
@@ -79,15 +155,15 @@ Este enemigo perseguirá a los dos protagonistas en las afueras de la ciudad. Ad
 ##### *Sombra*
 Forma que usará de transición entre la forma *Cara*, la que más usa, y su forma *Esqueleto*. La utilizará para no llamar la atención, ya que es translúcida, aunque no podrá atacar al jugador usando esta forma. El punto débil de esta transformación es su escasa velocidad. Los ojos tendrán un color morado muy claro, casi blanco.
 ##### *Cara*
-En esta forma, el monstruo tendrá unas manos muy largas que alargará en dirección al jugador cuando se acerque un poco a él. Caminará “enchepado”, moviendo la cabeza hacia arriba y abajo, tanto para andar o para perseguir a los jugadores. 
-La nariz asomará un poco, y en el momento que detecte al protagonista (animación de correr), una sonrisa alargada y antinatural asomará a la altura de los ojos.  
+En esta forma, el monstruo tendrá unas manos muy largas que alargará en dirección al jugador cuando se acerque un poco a él. Caminará “enchepado”, moviendo la cabeza hacia arriba y abajo, tanto para andar o para perseguir a los jugadores.
+La nariz asomará un poco, y en el momento que detecte al protagonista (animación de correr), una sonrisa alargada y antinatural asomará a la altura de los ojos.
 Lo único visible serán las manos, acabadas en dedos alargados y la cara (de un morado muy claro) semitapada por una capa negra que tapa el resto de su cuerpo. Es la forma más recurrente del Cambiaformas, y con la que más cómodo se siente.
 ##### *Niño*
 En esta forma, el monstruo se desplazará lento, con un andar torpe. Podrá seguir al jugador aunque atraviese resquicios por los que los monstruos de tamaño normal no lo pueden seguir.
-No será capaz de mantener esta forma durante mucho tiempo, y cada cierto tiempo tendrá una posibilidad de adoptar esta forma desde la forma *Caras*. También usará esta forma para seguir al jugador si este ha pasado por una abertura muy pequeña (entre 10 y 20 segundos después de que el jugador haya pasado). 
+No será capaz de mantener esta forma durante mucho tiempo, y cada cierto tiempo tendrá una posibilidad de adoptar esta forma desde la forma *Caras*. También usará esta forma para seguir al jugador si este ha pasado por una abertura muy pequeña (entre 10 y 20 segundos después de que el jugador haya pasado).
 En cuanto a sudescripción física, se trata de un niño con colmillos prominentes y garras, además de enormes ojos. La ropa es irrelevante, pero la cara tendrá el mismo tono morado claro que la de la forma “Caras”.
 ##### *Esqueleto*
-La forma más peligrosa del monstruo es prácticamente un esqueleto con piel, que siempre sonreirá, enseñando unos dientes muy alargados, y con unos ojos brillando en rojo. A diferencia de la forma del niño, esta forma requerirá pasar primero por la forma Sombra (y estar 5 segundos en ella). 
+La forma más peligrosa del monstruo es prácticamente un esqueleto con piel, que siempre sonreirá, enseñando unos dientes muy alargados, y con unos ojos brillando en rojo. A diferencia de la forma del niño, esta forma requerirá pasar primero por la forma Sombra (y estar 5 segundos en ella).
 Sus ojos brillan en la oscuridad, y tendrá un rango de visión mucho más largo que el resto de formas, viendo al jugador desde fuera de la pantalla de visión, y siendo además capaz de ver ligeramente en la oscuridad, pudiendo detectar al jugador si se encuentra muy cerca (aunque esté a oscuras), y verá también al jugador si tiene la linterna encendida (aunque esté escondido). Sus movimientos serán muy exagerados, andando con grandes zancadas, y moviendo los brazos de forma exagerada.
 
 #### Demonio (Tutorial)
@@ -139,7 +215,7 @@ Los enemigos poseerán distintos límites de visión para detectar al jugador, a
   - **ACTION3**: comms (menú de comunicaciones)
 - Controles del juego
   - **ESC**: menú en juego / pausa
-  
+
 #### En los menús
 - **WASD - CURSOR**: para moverse dentro del menú
 - **Enter - Space - Ratón - Touch**: para seleccionar una opción del menú
@@ -147,24 +223,24 @@ Los enemigos poseerán distintos límites de visión para detectar al jugador, a
 
 ### Mapas/Escenarios
 Requerimientos técnicos básicos:
-- Los escenarios se mapean en [**Tiled**](https://www.mapeditor.org/). 
-- El tamaño de tiles en tiled es de **16x16 pixels**. 
-- El videojuego se presentará en **resolución 720p (1280x720)**. 
+- Los escenarios se mapean en [**Tiled**](https://www.mapeditor.org/).
+- El tamaño de tiles en tiled es de **16x16 pixels**.
+- El videojuego se presentará en **resolución 720p (1280x720)**.
 - La pantalla de juego ocupa **80x45 tiles** en tiled.
 - El archivo Tiled se grabará en formato **Base64 sin comprimir**.
 - **Tileset incrustado** (embebed) en el archivo tiled.
-- Capas de tiles: 
+- Capas de tiles:
   - **foreground**: (elementos por delante del personaje)
   - **world**: (elementos justo por detras)
   - **background**: (elementos de fondo)
-- Capas de objetos: 
+- Capas de objetos:
   - **collisions**: (los objetos con los que colisiona - muros, paredes - y/o interactua el personaje)
 - El formato de exportación en Tiled será **JSON**
 
 ### Multiplayer
 
 El modo multijugador permitirá a un segundo jugador controlar el segundo personaje del juego. El juego debe poder
-cambiar entre el modo singleplayer y el modo multiplayer de forma transparente, cuando uno de los jugadores se 
+cambiar entre el modo singleplayer y el modo multiplayer de forma transparente, cuando uno de los jugadores se
 desconecte o la conectividad con el servidor se pierda, o cuando el jugador desee jugar offline sin consumir los
 datos de su movil.
 
@@ -180,7 +256,7 @@ Representado como un Integer de javascript (64 bits) en el que el byte menos sig
 tipo switch (0 - no activo, 1 - activo) para teclas y similares, y el byte mas significativo para comandos sin estado.
 
 ```
-0 0 0 0 0 0 0 0 X 0 0 0 0 0 0 0 
+0 0 0 0 0 0 0 0 X 0 0 0 0 0 0 0
 --------------- | | | | | | | --> UP
       |         | | | | | | ----> DOWN
       |         | | | | | ------> LEFT
@@ -192,11 +268,11 @@ tipo switch (0 - no activo, 1 - activo) para teclas y similares, y el byte mas s
       --------------------------> Comandos
 ```
 
-* Evento **GameState**: emitido por el game-engine, recibido por el input system, representa el estado actual de la partida 
+* Evento **GameState**: emitido por el game-engine, recibido por el input system, representa el estado actual de la partida
 
 Se representa como un ArrayBuffer de UInt8Array de javascript (n x 8 bits) que contiene una lista de definiciones de estado
 de distintos elementos del videojuego. Puede contener el estado completo o parcial de la partida en cualquier momento
-del tiempo. Normalmente en el arranque de la partida se enviará el estado completo y posteriormente tan solo actualizaciones 
+del tiempo. Normalmente en el arranque de la partida se enviará el estado completo y posteriormente tan solo actualizaciones
 del estado del juego, con el objetivo de que otros sistemas como el render-system representen el estado del juego actual.
 
 
