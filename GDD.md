@@ -121,6 +121,9 @@ Los jugadores jugadores, al verse expuestos a los monstruos, verán aumentar el 
 Los jugadores jugadores podrán escuchar a todos los enemigos, que harán distintos tipos de sonidos (en función del monstruo), lo que le indicará al jugador cuándo debe esconderse.
 #### **Interacciones con enemigos: Linterna del Miedo**
 Los jugadores jugadores poseen un nivel de Miedo, que indicará la Linterna del Miedo, iluminando cada vez menos. Sin embargo, ese no es el único efecto de que aumente el nivel del Miedo. Si el jugador tiene el nivel de miedo suficientemente alto, escuchará a los enemigos en sitios en los que no están (hay una pequeña posibilidad de que grite aleatoriamente si se acerca al límite), y si llega al límite, recuperará algo del nivel quedándose inmediatamente quieto.
+#### **Interacciones con enemigos: Tiempo de Reacción**
+Los enemigos poseerán distintos límites de visión para detectar al jugador, así como tiempos de reacción una vez han visto al jugador.
+
 
 ## Especificaciones y Diseño
 ### Controles
