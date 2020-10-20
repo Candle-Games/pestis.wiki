@@ -235,6 +235,9 @@ Requerimientos técnicos básicos:
   - **background**: (elementos de fondo)
 - Capas de objetos:
   - **collisions**: (los objetos con los que colisiona - muros, paredes - y/o interactua el personaje)
+- Propiedades de los objetos:
+  - **hideout**: (bool) Escondite
+  - **level**: (int) Nivel sobre el suelo, 0 es el nivel base.
 - El formato de exportación en Tiled será **JSON**
 
 ### Multiplayer
