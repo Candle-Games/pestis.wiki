@@ -98,7 +98,7 @@ En ella, nos meteremos en la piel de un par de niños que se ven forzados a esca
 - Movil (navegador web)
 
 ### Influencias
-* **Fran Bow**: Aventura gráfica 2D de resolución de puzzles, con temática de terror e historia por capítulos.
+* **Fran Bow**: Aventura gráfica de resolución de puzzles, con temática de terror e historia por capítulos.
 https://store.steampowered.com/app/362680/Fran_Bow/
 
 * **Gnarled Hag**: Juego de "encuentra la salida", en 2D, con temática de terror e historia simple.
@@ -124,6 +124,8 @@ _-historia del tutorial-_
 Un niño pregunta que qué era lo de la ventana, y el otro le responde que deberían ir a comprobar si sus padres están bien. Se libera el movimiento y deberán recoger las linternas de la planta baja para ir a la habitación de sus padres, ya que ya es de noche. Tras llegar a la habitación de sus padres, se escucha un gruñido, y se tienen que esconder en 5 seg. Aparece el *cambiaformas* y mata a los padres en una cinemática. Los niños deberán esquivarlo por toda la casa para salir de la misma. [FIN DEL EPISODIO]
 #### Capítulo 1
 _-historia del capítulo 1-_
+[CINEMÁTICA] Los niños se encuentran corriendo, y la silueta de un médico de la peste les chista desde un callejón. Al acercarse se ve un grupo de niños escondidos. El médico / narrador les dice que está reuniendo niños para ayudarlos a escapar. Les avisa de que va a ir esperándolos en ciertos lugares para calmarlos y darles indicaciones. También les dice que la puerta de la muralla más próxima se encuentra yendo hacia el *Este* (derecha). Según se están yendo, la última escena muestra a un cambiaformas en su forma de "Sombra" al final del callejón.[FIN]
+A lo largo del nivel, habrá 3 encuentros/charlas con ese médico, que esperará al jugador en puntos concretos, para después de restaurar su barra de Miedo, se irá para ayudar al resto de niños. Puede informar sobre el lore, dar información del nivel, o simplemente tranquilizar a los niños (preguntando si se encuentran bien, o si han visto al resto). Tras ello, se irá, desapareciendo ese "lugar seguro".
 #### Capítulo 2
 _-historia del capítulo 2-_
 #### Capítulo 3
@@ -149,6 +151,9 @@ Niño (o niña) asustadizo, pobre, que (desde mitad del tutorial) siempre lleva 
 
 #### Protagonista 2
 Es como el protagonista 1, pero en azul
+
+#### Médico de la Peste
+Alto y delgado, siempre va encapuchado y usando su traje, que se irá deteriorando según avance la partida. Será simpático y estará siempre preocupado por todos los niños, que serán su principal motivación para investigar qué está pasando. No tendrá animación de movimiento, aunque sí tendrá animación en la que se le vea respirar (más que nada para que destaque si se le ha colocado en un sitio oscuro o en el que es difícil de ver).
 
 #### Cambiaformas
 Este enemigo perseguirá a los dos protagonistas en las afueras de la ciudad. Adoptará, según la situación, cuatro aspectos distintos, con diferentes características:
@@ -191,6 +196,9 @@ Los jugadores podrán abrir y cerrar puertas. Cerradas, les impedirán avanzar o
 Los jugadores podrán recoger objetos que necesiten para avanzar si interactúan con ellos. De esta forma, los guardarán en un inventario compartido, pudiendo cualquiera de ellos utilizar todos los objetos almacenados para avanzar en la historia.
 #### **Interacciones con el entorno: Puertas frontales y grietas**
 Los jugadores podrán interactuar con grietas y puertas para acceder a zonas a las que algunos enemigos no pueden acceder, cambiando de zona de juego (pasando al interior de una casa, una cueva...). Estas puertas estarán siempre cerradas y no dejarán pasar la luz.
+#### **Interacciones con el entorno: Lugares seguros**
+Los jugadores podrán restaurar el nivel de miedo cuando se encuentren con el médico de la peste (a partir del cap. 1). En esta zona no pasarán monstruos, que cesarán su persecución cuando se aproximen a estas zonas. Si ignoran el encuentro, no recuperarán su medidor de miedo, y el médico se irá.
+
 #### **Interacciones con enemigos: Miedo**
 Los jugadores jugadores, al verse expuestos a los monstruos, verán aumentar el mivel de miedo de su personaje (el nivel aumenta más rápido cuando huye que cuando se esconde cerca de un enemigo, y a su vez, cuando se esconde cerca de un enemigo aumenta más que en la oscuridad).
 #### **Interacciones con enemigos: Sonido**
