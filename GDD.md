@@ -237,7 +237,8 @@ Requerimientos técnicos básicos:
   - **collisions**: (los objetos con los que colisiona - muros, paredes - y/o interactua el personaje)
 - Propiedades de los objetos:
   - **hideout**: (bool) Escondite
-  - **level**: (int) Nivel sobre el suelo, 0 es el nivel base.
+  - **level**: (int) Nivel sobre el suelo, 0 es el nivel base. Todos los objetos en el mismo nivel (incluido el suelo) tendrán el mismo valor en esta propiedad.
+
 - El formato de exportación en Tiled será **JSON**
 
 ### Multiplayer
