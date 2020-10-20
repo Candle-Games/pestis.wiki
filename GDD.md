@@ -236,8 +236,15 @@ Requerimientos técnicos básicos:
 - Capas de objetos:
   - **collisions**: (los objetos con los que colisiona - muros, paredes - y/o interactua el personaje)
 - Propiedades de los objetos:
-  - **hideout**: (bool) Escondite
-  - **level**: (int) Nivel sobre el suelo, 0 es el nivel base. Todos los objetos en el mismo nivel (incluido el suelo) tendrán el mismo valor en esta propiedad.
+  - **Type**: (string, incluida):
+    - ground: suelo
+    - hideout: escondite
+    - stairs: escaleras
+    - stairs_down: punto para descender de nivel, normalmente el comienzo de una escalera
+    - stairs_up: punto para ascender de nivel, normalmente el comienzo de una escalera
+    - lamp: punto de luz
+  - **hideout**: (bool, custom) Escondite
+  - **level**: (int, custom) Nivel sobre el suelo, 0 es el nivel base. Todos los objetos en el mismo nivel (incluido el suelo) tendrán el mismo valor en esta propiedad.
 
 - El formato de exportación en Tiled será **JSON**
 
