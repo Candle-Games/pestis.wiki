@@ -237,24 +237,39 @@ Requerimientos técnicos básicos:
 - La pantalla de juego ocupa **80x45 tiles** en tiled.
 - El archivo Tiled se grabará en formato **Base64 sin comprimir**.
 - **Tileset incrustado** (embebed) en el archivo tiled.
+- El formato de exportación en Tiled para el juego será **JSON**
 - Capas de tiles:
   - **foreground**: (elementos por delante del personaje)
   - **world**: (elementos justo por detras)
   - **background**: (elementos de fondo)
 - Capas de objetos:
   - **collisions**: (los objetos con los que colisiona - muros, paredes - y/o interactua el personaje)
+
+| Objeto  | type | Otras propiedades | Descripcion |
+|---|---|---|---|
+| Suelo  | ground | level | Suelo. No se puede atravesar. |
+| Pared | wall | level | Paredes. No se pueden atravesar. |
+| Puerta | door | opened | Puertas. Atravesables cuando están abiertas |
+| Hueco escaleras | stairs_top | level | Hueco para escaleras. Se pueden atravesar mientras se sube o baja la escalera. |
+| Inicio escalera | stairs_bottom | level | Área de subida de escaleras. |
+| Éscondite | hideout |  | Lugar donde el personaje puede esconderse |
+| Spawn points | spawnpoint | spawn_object |  Punto de inicio en la escena para los personajes, enemimgos, ... |
+| Puntos de luz | light | light_on | Punto de luz en la escena. |
+
 - Propiedades de los objetos:
   - **Type**: (string, incluida):
     - ground: suelo
     - hideout: escondite
     - stairs: escaleras
-    - stairs_down: punto para descender de nivel, normalmente el comienzo de una escalera
-    - stairs_up: punto para ascender de nivel, normalmente el comienzo de una escalera
-    - lamp: punto de luz
-  - **hideout**: (bool, custom) Escondite
+    - stairs_top: área para descender de nivel, normalmente el comienzo de una escalera
+    - stairs_bottom: área para ascender de nivel, normalmente el comienzo de una escalera
+    - light: punto de luz
   - **level**: (int, custom) Nivel sobre el suelo, 0 es el nivel base. Todos los objetos en el mismo nivel (incluido el suelo) tendrán el mismo valor en esta propiedad.
+  - **spawn_object**: (string, custom) Id del personaje a situar en el spawn point.
+  - **opened**: (bool, custom) Si la puerta está abierta o no.
+  - **light_on**: (bool, custom) Si la luz está encendida o no.
 
-- El formato de exportación en Tiled será **JSON**
+[[https://github.com/Candle-Games/pestis/wiki/images/tiled-map.png|alt=Ejemplo de mapa]]
 
 ### Multiplayer
 
