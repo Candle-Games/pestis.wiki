@@ -248,8 +248,10 @@ Requerimientos técnicos básicos:
 | Objeto  | type | Otras propiedades | Descripcion |
 |---|---|---|---|
 | Suelo  | ground | level | Suelo. No se puede atravesar. |
-| Pared | wall | level | Paredes. No se pueden atravesar. |
+| Pared | ground | level | Paredes. No se pueden atravesar. |
+| Techos | ground | level | Techos. No se pueden atravesar. |
 | Puerta | door | opened | Puertas. Atravesables cuando están abiertas |
+| Escaleras | stairs | level | Escaleras. |
 | Hueco escaleras | stairs_top | level | Hueco para escaleras. Se pueden atravesar mientras se sube o baja la escalera. |
 | Inicio escalera | stairs_bottom | level | Área de subida de escaleras. |
 | Éscondite | hideout |  | Lugar donde el personaje puede esconderse |
@@ -259,6 +261,7 @@ Requerimientos técnicos básicos:
 - Propiedades de los objetos:
   - **Type**: (string, incluida):
     - ground: suelo
+    - door: puerta
     - hideout: escondite
     - stairs: escaleras
     - stairs_top: área para descender de nivel, normalmente el comienzo de una escalera
