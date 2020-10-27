@@ -238,11 +238,22 @@ Requerimientos técnicos básicos:
 - El archivo Tiled se grabará en formato **Base64 sin comprimir**.
 - **Tileset incrustado** (embebed) en el archivo tiled.
 - El formato de exportación en Tiled para el juego será **JSON**
-- Capas de tiles:
+#### Capas de tiles:
+Estos son ejemplos, pero se pueden incluir tantas capas de tiles como se quiera...
+importante, todas las capas de tiles deben tener una propiedad **depth**
+
   - **foreground**: (elementos por delante del personaje)
   - **world**: (elementos justo por detras)
   - **background**: (elementos de fondo)
-- Capas de objetos:
+
+Propiedades de las capas de objetos
+
+  - **depth**: (int, custom): Profundidad en la escena. Profundidad 1 es la capa mas profunda. De ahí en adelante 
+    se organizan aumentando la profundidad para acercarnos al jugador. 
+    
+#### Capas de objetos:
+En principio una capa de objetos.
+
   - **collisions**: (los objetos con los que colisiona - muros, paredes - y/o interactua el personaje)
 
 | Objeto  | type | Otras propiedades | Descripcion |
