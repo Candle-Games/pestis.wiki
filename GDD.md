@@ -148,35 +148,43 @@ _-historia del capítulo 10-_
 ### Personajes
 #### Protagonistas 1
 Niño (o niña) asustadizo, pobre, que (desde mitad del tutorial) siempre lleva encima una linterna que, aparte de aportar visión, indica el nivel de miedo del personaje. Sus enormes ojos, linterna, y la mochila que cuelga de su cinturón (sobre la que siempre tendrá una mano) son sus elementos más destacables, además de su ropa en tonos de rojo.
+Altura: 130cm
 
 #### Protagonista 2
 Es como el protagonista 1, pero en azul
 
 #### Médico de la Peste
 Alto y delgado, siempre va encapuchado y usando su traje, que se irá deteriorando según avance la partida. Será simpático y estará siempre preocupado por todos los niños, que serán su principal motivación para investigar qué está pasando. No tendrá animación de movimiento, aunque sí tendrá animación en la que se le vea respirar (más que nada para que destaque si se le ha colocado en un sitio oscuro o en el que es difícil de ver).
+Altura: 165cm
 
 #### Cambiaformas
 Este enemigo perseguirá a los dos protagonistas en las afueras de la ciudad. Adoptará, según la situación, cuatro aspectos distintos, con diferentes características:
 ##### *Sombra*
 Forma que usará de transición entre la forma *Cara*, la que más usa, y su forma *Esqueleto*. La utilizará para no llamar la atención, ya que es translúcida, aunque no podrá atacar al jugador usando esta forma. El punto débil de esta transformación es su escasa velocidad. Los ojos tendrán un color morado muy claro, casi blanco.
+Altura: 100cm
 ##### *Cara*
 En esta forma, el monstruo tendrá unas manos muy largas que alargará en dirección al jugador cuando se acerque un poco a él. Caminará “enchepado”, moviendo la cabeza hacia arriba y abajo, tanto para andar o para perseguir a los jugadores.
 La nariz asomará un poco, y en el momento que detecte al protagonista (animación de correr), una sonrisa alargada y antinatural asomará a la altura de los ojos.
 Lo único visible serán las manos, acabadas en dedos alargados y la cara (de un morado muy claro) semitapada por una capa negra que tapa el resto de su cuerpo. Es la forma más recurrente del Cambiaformas, y con la que más cómodo se siente.
+Altura: 160cm
 ##### *Niño*
 En esta forma, el monstruo se desplazará lento, con un andar torpe. Podrá seguir al jugador aunque atraviese resquicios por los que los monstruos de tamaño normal no lo pueden seguir.
 No será capaz de mantener esta forma durante mucho tiempo, y cada cierto tiempo tendrá una posibilidad de adoptar esta forma desde la forma *Caras*. También usará esta forma para seguir al jugador si este ha pasado por una abertura muy pequeña (entre 10 y 20 segundos después de que el jugador haya pasado).
 En cuanto a sudescripción física, se trata de un niño con colmillos prominentes y garras, además de enormes ojos. La ropa es irrelevante, pero la cara tendrá el mismo tono morado claro que la de la forma “Caras”.
+Altura: 110cm
 ##### *Esqueleto*
 La forma más peligrosa del monstruo es prácticamente un esqueleto con piel, que siempre sonreirá, enseñando unos dientes muy alargados, y con unos ojos brillando en rojo. A diferencia de la forma del niño, esta forma requerirá pasar primero por la forma Sombra (y estar 5 segundos en ella).
 Sus ojos brillan en la oscuridad, y tendrá un rango de visión mucho más largo que el resto de formas, viendo al jugador desde fuera de la pantalla de visión, y siendo además capaz de ver ligeramente en la oscuridad, pudiendo detectar al jugador si se encuentra muy cerca (aunque esté a oscuras), y verá también al jugador si tiene la linterna encendida (aunque esté escondido). Sus movimientos serán muy exagerados, andando con grandes zancadas, y moviendo los brazos de forma exagerada.
+Altura: 180cm
 
 #### Demonio (Tutorial)
 Este enemigo se dedicará a bajar nuestra cordura apareciendo mirando tras las ventanas, apareciendo con una muy baja frecuencia para aumentar en gran medida el nivel de miedo. En este punto, el demonio no tendrá animación de movimiento, más allá de un posible breve parpadeo. El físico que el jugador percibirá será su cara, enormes colmillos y sus cuernos, con unos ojos amarillos que destacan sobre su cara roja.
+Altura: 250cm
 
 #### Cuervos
 Este enemigo aparecerá a lo largo de todo el juego en zonas altas o abiertas, pudiendo llegar a acumularse varios en una misma zona. Verlos o esconderse de ellos no influirá en el nivel de miedo del protagonista, pero ser atrapado por uno le subirá de forma considerable el nivel de miedo, y lo dejará quieto un breve periodo de tiempo.
 Tendrán 3 posibles formas: Un cuervo con un ojo colgando, un cuervo "normal" (sin ninguna deformidad aparente), y un cuervo con las tripas colgando. Se desplazarán volando, aunque podrán posarse en el suelo, y seguirán al jugador por grietas y puertas abiertas, pero no podrán abrirlas, volviendo a su punto de respawn en el caso de no poder alcanzar al jugador.
+Altura: 80cm
 
 ### Gameplay
 _-aqui van todas las mecanicas del juego-_
