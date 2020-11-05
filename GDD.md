@@ -26,6 +26,7 @@
   - [Personajes](#personajes)
     - [Protagonistas 1](#protagonistas-1)
     - [Protagonista 2](#protagonista-2)
+    - [Médico de la Peste](#m%C3%A9dico-de-la-peste)
     - [Cambiaformas](#cambiaformas)
       - [*Sombra*](#sombra)
       - [*Cara*](#cara)
@@ -40,6 +41,7 @@
     - [**Interacciones con el entorno: Puertas laterales**](#interacciones-con-el-entorno-puertas-laterales)
     - [**Interacciones con el entorno: Objetos clave**](#interacciones-con-el-entorno-objetos-clave)
     - [**Interacciones con el entorno: Puertas frontales y grietas**](#interacciones-con-el-entorno-puertas-frontales-y-grietas)
+    - [**Interacciones con el entorno: Lugares seguros**](#interacciones-con-el-entorno-lugares-seguros)
     - [**Interacciones con enemigos: Miedo**](#interacciones-con-enemigos-miedo)
     - [**Interacciones con enemigos: Sonido**](#interacciones-con-enemigos-sonido)
     - [**Interacciones con enemigos: Linterna del Miedo**](#interacciones-con-enemigos-linterna-del-miedo)
@@ -49,6 +51,9 @@
     - [In game](#in-game)
     - [En los menús](#en-los-men%C3%BAs)
   - [Mapas/Escenarios](#mapasescenarios)
+    - [Capas de tiles y/o objetos de visualización:](#capas-de-tiles-yo-objetos-de-visualizaci%C3%B3n)
+    - [Capas de objetos:](#capas-de-objetos)
+  - [Animaciones de los personajes](#animaciones-de-los-personajes)
   - [Multiplayer](#multiplayer)
     - [Mensajes del sistema de comunicaciones](#mensajes-del-sistema-de-comunicaciones)
 - [Arte visual](#arte-visual)
@@ -246,15 +251,15 @@ Requerimientos técnicos básicos:
 - El archivo Tiled se grabará en formato **Base64 sin comprimir**.
 - **Tileset incrustado** (embebed) en el archivo tiled.
 - El formato de exportación en Tiled para el juego será **JSON**
-#### Capas de tiles:
+#### Capas de tiles y/o objetos de visualización:
 Estos son ejemplos, pero se pueden incluir tantas capas de tiles como se quiera...
-importante, todas las capas de tiles deben tener una propiedad **depth**
+importante, todas las capas de tiles deben tener una propiedad **depth** para ser renderizadas.
 
   - **foreground**: (elementos por delante del personaje)
   - **world**: (elementos justo por detras)
   - **background**: (elementos de fondo)
 
-Propiedades de las capas de objetos
+Propiedades de las capas de tiles
 
   - **depth**: (int, custom): Profundidad en la escena. Profundidad 1 es la capa mas profunda. De ahí en adelante 
     se organizan aumentando la profundidad para acercarnos al jugador. 
@@ -292,6 +297,51 @@ En principio una capa de objetos.
   - **light_on**: (bool, custom) Si la luz está encendida o no.
 
 [[https://github.com/Candle-Games/pestis/wiki/images/tiled-map.png|alt=Ejemplo de mapa]]
+
+### Animaciones de los personajes
+
+Las animaciones de los personajes se empaquetaran en un atlas de texturas por personaje,
+con una carpeta dentro del atlas para cada animación con el nombre de la animación. Se generará un descriptor
+JSON del atlas de textura empleando texture packer o alguna herramienta similar. Cosas a tener
+en cuenta:
+
+- El nombre del fichero json descriptor del atlas corresponderá con el ID del personaje en cuestión 
+  (p.e. **pc1.json** para el player character 1)
+- El json del atlas de textura tendrá "carpetas" con el nombre de la animación correspondiente (p.e. **walk**)
+- Las texturas y json del atlas generados se subirán al proyecto en la carpeta **resources/sprites** dentro de una subcarpeta
+  con el mismo nombre que el ID del personaje (p.e. **resources/sprites/pc1**)
+- Además de las texturas y el json del atlas, dentro de la carpeta del personaje se creará un 
+  fichero de descripción de las animaciones. Este fichero tendra como nombre el ID del personaje seguido del 
+  sufijo **-animations** (p.e. **pc1-animations.json**). Este fichero tendrá un objeto con array de descriptores 
+  de animaciones dentro de la clave **animations**, cada una con al menos
+  los siguientes campos:
+  - **key**: nombre clave de la animación
+  - **prefix**: prefijo (carpeta+prefijo de nombre) de los archivos de esta animación dentro del atlas
+  - **suffix**: sufijo y/o extensión de los archivos de esta animación dentro del atlas
+  - **start**: número del primer frame de la animación
+  - **end**: número del último frame de la animación
+  - **zeroPad**: numero total de digitos de los números de frames de la animación
+  - **frameRate**: frame rate al que hay que ejecutar la animación en su velocidad normal
+  - **repeat**: numero de veces a repetir la animación, -1 para repetir de forma infinita
+  
+Un ejemplo de este fichero de descripción de animaciones con una animación de caminar:
+
+```
+{
+  "animations": [
+    {
+      "key": "walk",
+        "prefix": "walk/Character",
+        "suffix": ".png",
+        "start": 1,
+        "end": 73,
+        "zeroPad":  4,
+        "frameRate": 25,
+        "repeat": -1
+      }
+  ]
+}
+```
 
 ### Multiplayer
 
