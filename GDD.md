@@ -211,6 +211,8 @@ Los jugadores podrán recoger objetos que necesiten para avanzar si interactúan
 Los jugadores podrán interactuar con grietas y puertas para acceder a zonas a las que algunos enemigos no pueden acceder, cambiando de zona de juego (pasando al interior de una casa, una cueva...). Estas puertas estarán siempre cerradas y no dejarán pasar la luz.
 #### **Interacciones con el entorno: Lugares seguros**
 Los jugadores podrán restaurar el nivel de miedo cuando se encuentren con el médico de la peste (a partir del cap. 1). En esta zona no pasarán monstruos, que cesarán su persecución cuando se aproximen a estas zonas. Si ignoran el encuentro, no recuperarán su medidor de miedo, y el médico se irá.
+#### **Interacciones con el entorno: Escondites**
+Los jugadores podrán agacharse cuando se encuentren al lado de objetos como cajas, armarios, mesas... De esta forma, su personaje se "esconderá" tras ellos, lo que impedirá a los enemigos localizarles. Si se encontraban en persecución, los enemigos se quedarán cerca del escondite, bajando su cordura
 
 #### **Interacciones con enemigos: Miedo**
 Los jugadores jugadores, al verse expuestos a los monstruos, verán aumentar el mivel de miedo de su personaje (el nivel aumenta más rápido cuando huye que cuando se esconde cerca de un enemigo, y a su vez, cuando se esconde cerca de un enemigo aumenta más que en la oscuridad).
