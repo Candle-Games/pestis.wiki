@@ -153,7 +153,12 @@ Capítulo que transcurre dentro de las cuevas, y donde todos los monstruos será
 [CINEMÁTICA] Los niños, en el bosque, comienzan a ser perseguidos por el hombre lobo, y consiguen huir hasta una cabaña, donde una figura atranca la puerta. El Plague Dr, mientras el hombre lobo intenta entrar, explica que en esa cabaña había almacenadas unas cuantas monedas de plata en la casa, que ha conseguido fundir en la fragua de la parte trasera de la casa, desde donde vio un pueblo vacío, mientras va armando un perno en una ballesta. El hombre lobo irrumpe en la casa, siendo abatido inmediatamente por el plague doctor [FIN]
 
 #### Capítulo 6
-_-historia del capítulo 6-_
+[CINEMÁTICA] El Plague Dr. se encuentra impaciente, sentado en una de las casas del pueblo frente a los dos protagonistas. Finalmente asume que no van a llegar más niños, y decide explicarles a los dos protagonistas que, ya que no va a llegar nadie más, que lo esperen allí, ya que irá a ver si los rumores de brujas eran reales en un claro en el que ha descubierto que se podían haber reunido. Los niños lo siguen sin que este se de cuenta [FIN]
+
+En este capítulo, los niños tendrán que subir una colina (bosque en la superficie, con hellhounds y cuervos, y brujas en algunas cuevas dentro de la montaña). Cuando lleguen a la cima de la colina deberán detener, junto al Plague Dr, un ritual en el que las brujas están sacrificando al resto de niños (De fondo, puede observarse un pilar de luz que surge del castillo). Tras interrumpirlo (realmente los niños solo distraerán a las brujas mientras el Plague Dr. atacará a las que realizan el ritual), estas mueren, siendo arrastradas bajo tierra.
+
+[CINEMÁTICA] El Plague Dr. se derrumba, en shock, ya que no ha logrado salvar a prácticamente nadie. A estas alturas está sangrando por varias heridas. Los niños vuelven a la casa del pueblo, siguiendo las órdenes del abatido Plague Dr. Tras irse los niños, este se levanta con mucho esfuerzo y se pone a investigar para qué servía el ritual en un libro que leía una de las brujas en el ritual (desde este plano se verá una daga que sostenía una de las brujas)]
+
 #### Capítulo 7
 _-historia del capítulo 7-_
 #### Capítulo 8
