@@ -130,9 +130,15 @@ Un niño pregunta que qué era lo de la ventana, y el otro le responde que deber
 #### Capítulo 1
 _-historia del capítulo 1-_
 [CINEMÁTICA] Los niños se encuentran corriendo, y la silueta de un médico de la peste les chista desde un callejón. Al acercarse se ve un grupo de niños escondidos. El médico / narrador les dice que está reuniendo niños para ayudarlos a escapar. Les avisa de que va a ir esperándolos en ciertos lugares para calmarlos y darles indicaciones. También les dice que la puerta de la muralla más próxima se encuentra yendo hacia el *Este* (derecha). Según se están yendo, la última escena muestra a un cambiaformas en su forma de "Sombra" al final del callejón.[FIN]
-A lo largo del nivel, habrá 3 encuentros/charlas con ese médico, que esperará al jugador en puntos concretos, para después de restaurar su barra de Miedo, se irá para ayudar al resto de niños. Puede informar sobre el lore, dar información del nivel, o simplemente tranquilizar a los niños (preguntando si se encuentran bien, o si han visto al resto). Tras ello, se irá, desapareciendo ese "lugar seguro".
+A lo largo del nivel, habrá 2 encuentros/charlas con ese médico, que esperará al jugador en puntos concretos, para después de restaurar su barra de Miedo, se irá para ayudar al resto de niños. Puede informar sobre el lore, dar información del nivel, o simplemente tranquilizar a los niños (preguntando si se encuentran bien, o si han visto al resto). Tras ello, se irá, desapareciendo ese "lugar seguro".
+El Plague Dr. les contará a los jugadores que aún no sabe qué quiere el demonio que ha entrado en la ciudad, pero que de ninguna forma va a permitir que este atrape a los niños, diciendo que "Al menos, salvará eso..."
+En una segunda zona segura, hablará de que perdió unas notas sobre una investigación acerca de criaturas peligrosas que vivían cerca a lo largo de su última visita al bosque. Le hablará de una quimera que se encontraba cerca de un lago cercano, y de unos seres llamados doppelgänger, una tribu de caníbales que atraen gente adoptando la forma de animales y personas amistosas.
+
 #### Capítulo 2
 _-historia del capítulo 2-_
+El jugador se encontrará en la zona de la ciudad cercana a la muralla. en esta parte, no habrá apenas luces, y únicamente habrá una conversación entre el jugador y el Plague Dr. En esta, el médico le contará al jugador que el resto de plague drs. llevan desaparecidos desde el mediodía, y que no tiene ni idea de dónde están. Dice también que se pondrá a investigar sobre ello tras ponerlos a salvo. Al finalizar el nivel, inicia una cinemática.
+[CINEMÁTICA: El plague dr. se encuentra en la puerta abierta, mientras un grupo de niños va saliendo, cuando aparece el demonio del tutorial aparece desde detrás de una esquina, y el plague dr. acciona el mecanismo que abría la puerta para que baje ahora, tras lo cual lo rompe. La última imagen muestra al plague dr. huyendo con unos cuantos niños mientras la puerta se encuentra ya medio cerrada, con el demonio y unos cuantos niños detrás.]
+
 #### Capítulo 3
 _-historia del capítulo 3-_
 #### Capítulo 4
