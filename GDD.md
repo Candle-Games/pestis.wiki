@@ -125,7 +125,7 @@ Dos niños deberán escapar de una ciudad asolada por la peste negra, ayudados p
 #### Tutorial
 [CINEMÁTICA] Dos niños vuelven a su casa, en las afueras de la ciudad (X), viéndose de fondo dos linternas sobre una mesa. Siguiente viñeta: (recuerdo) Los niños en la cama son tranquilizados por su padre, que les dice que son "linternas especiales, que siempre les ayudarán a ver los peligros". Siguiente viñeta: Los niños abren una puerta (linterna en mano) y en el fondo de una estancia a oscuras aparecen dos adultos tumbados en una cama. Siguiente viñeta: los niños alimentan a sus padres. Siguiente viñeta: Los niños lloran en la cama de su habitación (ventana de fondo, aparece el demonio sonriendo)[FIN]
 
-Un niño pregunta que qué era lo de la ventana, y el otro le responde que deberían ir a comprobar si sus padres están bien. Se libera el movimiento y deberán recoger las linternas de la planta baja para ir a la habitación de sus padres, ya que ya es de noche. Tras llegar a la habitación de sus padres, se escucha un gruñido, y se tienen que esconder en 5 seg. Aparece el *cambiaformas* y mata a los padres en una cinemática. Los niños deberán esquivarlo por toda la casa para salir de la misma. [FIN DEL EPISODIO]
+Un niño pregunta que qué era lo de la ventana, y el otro le responde que deberían ir a comprobar si sus padres están bien. Se libera el movimiento y deberán recoger las linternas de la planta baja para ir a la habitación de sus padres, ya que ya es de noche. Tras llegar a la habitación de sus padres, se escucha un gruñido, y se tienen que esconder en 5 seg. Aparece el *cambiaformas* y mata a los padres en una cinemática. Los niños deberán esquivarlo por toda la casa para salir de la misma.
 
 #### Capítulo 1
 [CINEMÁTICA] Los niños se encuentran corriendo, y la silueta de un médico de la peste les chista desde un callejón. Al acercarse se ve un grupo de niños escondidos. El médico / narrador les dice que está reuniendo niños para ayudarlos a escapar. Les avisa de que va a ir esperándolos en ciertos lugares para calmarlos y darles indicaciones. También les dice que la puerta de la muralla más próxima se encuentra yendo hacia el *Este* (derecha). Según se están yendo, la última escena muestra a un cambiaformas en su forma de "Sombra" al final del callejón [FIN]
@@ -145,7 +145,8 @@ Primer capítulo en el bosque, perseguidos por hellhounds. Episodio sin mucha ve
 [CINEMÁTICA] El plague dr. se encuentra cabizbajo. A su alrededor hay unos pocos niños (entre ellos los protagonistas). Les informa de un pueblo cercano en el que deberían poder refugiarse, y que él irá investigando por el bosque, ya que hay ciertos rumores que ha oído y no le gustan mucho [FIN]
 
 #### Capítulo 4
-_-historia del capítulo 4-_
+En este capítulo, recorrerán un laberinto de túneles, perseguidos por el hombre lobo. En este capítulo no habrá reuniones con el plague dr, el cual únicamente les hablará desde pequeños resquicios en las cuevas por donde pasa algo de luz para indicarles el camino a seguir. En cierto momento, y sin salir de los túneles, atravesarán una sima que el hombre lobo no podrá saltar, impidiendo así al mismo seguir con la persecución.
+
 #### Capítulo 5
 _-historia del capítulo 5-_
 #### Capítulo 6
