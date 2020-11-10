@@ -67,7 +67,8 @@
   - [Mapa 2](#mapa-2)
   - [Props](#props)
 - [Arte sonoro](#arte-sonoro)
-  - [Main theme](#main-theme)
+  - [Notas generales](#notas-generales)
+  - [Tema princial](#tema-principal)
   - [Banda sonora](#banda-sonora)
   - [Efectos de sonido](#efectos-de-sonido)
 - [UX/UI](#uxui)
@@ -427,7 +428,7 @@ _- Como los anteriores, para cada objeto del gameplay-_
 
 ## Arte sonoro
 
-### Notas generales sobre la composición
+### Notas generales
 La banda sonora ha sido compuesta de forma original por el compositor del juego haciendo uso del programa FL Studio 20. Los instrumentos usados han sido instrumentos de cuerda, pads o drones graves sintetizados y campanas sintetizadas. La idea era crear una banda sonora que produzca en el jugador miedo pero que también le haga sentir la tragedia causada por la propagación de la peste negra en la ciudad de los protagonistas.
 
 ### Tema principal
