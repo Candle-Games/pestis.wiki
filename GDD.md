@@ -139,16 +139,19 @@ El jugador se encontrará en la zona de la ciudad cercana a la muralla. en esta 
 
 [CINEMÁTICA] El plague dr. se encuentra en la puerta abierta, mientras un grupo de niños va saliendo, cuando aparece el demonio del tutorial aparece desde detrás de una esquina, y el plague dr. acciona el mecanismo que abría la puerta para que baje ahora, tras lo cual lo rompe. La última imagen muestra al plague dr. huyendo con unos cuantos niños mientras la puerta se encuentra ya medio cerrada, con el demonio y unos cuantos niños detrás [FIN]
 
-Primer capítulo en el bosque, perseguidos por hellhounds. Episodio sin mucha verticalidad, salvo por un par de pequeños túneles subterráneos en los que los jugadores se podrán meter, diseñado para que los jugadores distaigan a los perros para que el otro pueda avanzar. Al final del episodio, se encontrarán al plague dr, quien les dará indicaciones para llegar al pueblo a través de unas cuevas un poco más adelante. Los jugadores entrarán en ellas mientras (en algún punto del fondo) un hombre lobo sale de detrás de unos cuantos árboles en dirección a ellos.
-
 #### Capítulo 3
 [CINEMÁTICA] El plague dr. se encuentra cabizbajo. A su alrededor hay unos pocos niños (entre ellos los protagonistas). Les informa de un pueblo cercano en el que deberían poder refugiarse, y que él irá investigando por el bosque, ya que hay ciertos rumores que ha oído y no le gustan mucho [FIN]
 
+Primer capítulo en el bosque, perseguidos por hellhounds. Episodio sin mucha verticalidad, salvo por un par de pequeños túneles subterráneos en los que los jugadores se podrán meter, diseñado para que los jugadores distaigan a los perros para que el otro pueda avanzar. Al final del episodio, se encontrarán al plague dr, quien les dará indicaciones para llegar al pueblo a través de unas cuevas un poco más adelante. Los jugadores entrarán en ellas mientras (en algún punto del fondo) un hombre lobo sale de detrás de unos cuantos árboles en dirección a ellos.
+
 #### Capítulo 4
-En este capítulo, recorrerán un laberinto de túneles, perseguidos por el hombre lobo. En este capítulo no habrá reuniones con el plague dr, el cual únicamente les hablará desde pequeños resquicios en las cuevas por donde pasa algo de luz para indicarles el camino a seguir. En cierto momento, y sin salir de los túneles, atravesarán una sima que el hombre lobo no podrá saltar, impidiendo así al mismo seguir con la persecución.
+En este capítulo, recorrerán un laberinto de túneles que conforman las cuevas, perseguidos por el hombre lobo. En este capítulo no habrá reuniones con el plague dr, el cual únicamente les hablará desde pequeños resquicios en las cuevas por donde pasa algo de luz para indicarles el camino a seguir. En cierto momento, y sin salir de los túneles, atravesarán una sima que el hombre lobo no podrá saltar, impidiendo así al mismo seguir con la persecución.
 
 #### Capítulo 5
-_-historia del capítulo 5-_
+Capítulo que transcurre dentro de las cuevas, y donde todos los monstruos serán los doppelgänger que mencionaba el Plague Dr en su segundo monólogo del capítulo 2. Estos monstruos tomarán la forma del Plague Dr, y atacarán a los jugadores si intentan hablar con ellos en esas falsas "zonas seguras". Al salir de estas cuevas (final) se inicia una cinemática.
+
+[CINEMÁTICA] Los niños, en el bosque, comienzan a ser perseguidos por el hombre lobo, y consiguen huir hasta una cabaña, donde una figura atranca la puerta. El Plague Dr, mientras el hombre lobo intenta entrar, explica que en esa cabaña había almacenadas unas cuantas monedas de plata en la casa, que ha conseguido fundir en la fragua de la parte trasera de la casa, desde donde vio un pueblo vacío, mientras va armando un perno en una ballesta. El hombre lobo irrumpe en la casa, siendo abatido inmediatamente por el plague doctor [FIN]
+
 #### Capítulo 6
 _-historia del capítulo 6-_
 #### Capítulo 7
