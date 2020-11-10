@@ -135,10 +135,12 @@ En una segunda zona segura, hablará de que perdió unas notas sobre una investi
 
 #### Capítulo 2
 El jugador se encontrará en la zona de la ciudad cercana a la muralla. en esta parte, no habrá apenas luces, y únicamente habrá una conversación entre el jugador y el Plague Dr. En esta, el médico le contará al jugador que el resto de plague drs. llevan desaparecidos desde el mediodía, y que no tiene ni idea de dónde están. Dice también que se pondrá a investigar sobre ello tras ponerlos a salvo. Al finalizar el nivel, inicia una cinemática.
-[CINEMÁTICA: El plague dr. se encuentra en la puerta abierta, mientras un grupo de niños va saliendo, cuando aparece el demonio del tutorial aparece desde detrás de una esquina, y el plague dr. acciona el mecanismo que abría la puerta para que baje ahora, tras lo cual lo rompe. La última imagen muestra al plague dr. huyendo con unos cuantos niños mientras la puerta se encuentra ya medio cerrada, con el demonio y unos cuantos niños detrás.]
+[CINEMÁTICA] El plague dr. se encuentra en la puerta abierta, mientras un grupo de niños va saliendo, cuando aparece el demonio del tutorial aparece desde detrás de una esquina, y el plague dr. acciona el mecanismo que abría la puerta para que baje ahora, tras lo cual lo rompe. La última imagen muestra al plague dr. huyendo con unos cuantos niños mientras la puerta se encuentra ya medio cerrada, con el demonio y unos cuantos niños detrás [FIN]
+Primer capítulo en el bosque, perseguidos por hellhounds. Episodio sin mucha verticalidad, salvo por un par de pequeños túneles subterráneos en los que los jugadores se podrán meter, diseñado para que los jugadores distaigan a los perros para que el otro pueda avanzar. Al final del episodio, se encontrarán al plague dr, quien les dará indicaciones para llegar al pueblo a través de unas cuevas un poco más adelante. Los jugadores entrarán en ellas mientras (en algún punto del fondo) un hombre lobo sale de detrás de unos cuantos árboles en dirección a ellos.
 
 #### Capítulo 3
-_-historia del capítulo 3-_
+[CINEMÁTICA: El plague dr. se encuentra cabizbajo. A su alrededor hay unos pocos niños (entre ellos los protagonistas). Les informa de un pueblo cercano en el que deberían poder refugiarse, y que él irá investigando por el bosque, ya que hay ciertos rumores que ha oído y no le gustan mucho]
+
 #### Capítulo 4
 _-historia del capítulo 4-_
 #### Capítulo 5
