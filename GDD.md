@@ -173,10 +173,18 @@ Los niños atraviesan las alcantarillas, donde una enorme cantidad de zombies (l
 
 Tras avanzar por la parte rica de la ciudad, perseguidos por doctores de la plaga de aspecto siniestro, encuentran el castillo con la puerta de la entrada rota. El demonio del tutorial los estará persiguiendo, y no podrán esconderse si les ve. Para huir del mismo deberán introducirse por huecos (ventanas, barricadas…) por los que no pueda pasar. Sin embargo será mucho más rápido que cualquier otro enemigo, y la cordura de los niños bajará muy rápido a su lado. Esta no se recuperará durante las conversaciones en las “zonas seguras” con el dr. Tras una pelea/puzzle/huida, saltará una cinemática.
 
-[CINEMÁTICA] El dr, escondido en las sombras, consigue apuñalar al demonio mientras perseguía a los chicos. Poco después, se ríe y empieza a afirmar ser un “nuevo Mesías” mientras ataca a los niños [FIN]
+[CINEMÁTICA] El dr, escondido en las sombras, consigue apuñalar al demonio mientras perseguía a los chicos, lo que parece acabar con el mismo. Poco después, se ríe y empieza a afirmar ser un “nuevo Mesías” mientras ataca a los niños [FIN]
 
 #### Capítulo 10
-_-historia del capítulo 10-_
+[CINEMÁTICA] Los niños se despiertan, encontrándose atados en un sótano. Escuchan la voz distorsionada del Plague Dr desde una sala arriba. Vemos un plano del Plague Dr, que se encuentra en muy mal estado, dando un discurso en una catedral frente a una multitud de doctores, en el que habla de un “sacrificio final”, en el que quemará con los niños para renacer con el poder del Demonio [FIN]
+
+Los niños deberán intentar escapar de la catedral en la que los han secuestrado (ya no poseen las linternas), dando lugar a una lucha/puzzle con el dr, en la que la catedral empezará a arder. A lo largo del nivel, el Plague Dr. empezará a revelar que, pese a que el gremio en un principio quería ayudar a la gente, acabó corrompiéndose debido a priorizar la riqueza de los que vivían en el castillo. Revela que todo lo ocurrido esa noche fue debido a que necesitaban un "Elegido" que derrotase a las brujas y se sacrificara con algo importante para él, para renacer con fuerza para guiar al Culto. A mitad del nivel, se iniciará un incendio. Tras llegar a un punto cercano a la salida, habrá una cinemática con elección (en la que cada jugador podrá elegir independientemente).
+
+[CINEMÁTICA] El dr, herido y aparentemente cuerdo y arrepentido (ya sin máscara), les dice a los niños que sigue habiendo un riesgo de que uno de los tres tuviera aún al demonio en su interior. Dice que, si mueren sin seguir el ritual, el demonio seguirá muerto y no podrá matar a más gente, pero si escapan, podría regresar.
+
+Si el jugador confía en su palabra, los 3 se abrazan, y en la siguiente imagen se ve cómo se derrumba la catedral. Momentos después, de los escombros y la ceniza empieza a asomar la garra del demonio. Créditos [FIN]
+
+Si el jugador desconfía, los niños intentarán escapar, pero el dr. conseguirá retener a uno de ellos el tiempo suficiente para que una viga se derrumbe sobre ambos, sin poder hacer el otro niño nada. Tras volver a su casa, el niño superviviente irá a su habitación y comenzará a llorar en su cama. Al rato, se enfocará a la ventana, donde el demonio se asomará de repente sonriendo. Créditos [FIN]
 
 ### Personajes
 #### Protagonistas 1
