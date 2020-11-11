@@ -169,7 +169,12 @@ Vuelta por las cuevas a la ciudad, aunque ahora los döpplegangers se convierten
 Los niños atraviesan las alcantarillas, donde una enorme cantidad de zombies (los que sobrevivieron a la peste negra, según les dice el Plague Dr.) les empieza a perseguir. No son especialmente rápidos, pero son muchos, y muy sensibles a la luz. En este nivel, habrá una única charla con el dr. aunque no aliviará el nivel de miedo, y el jugador necesitará estar mucho tiempo a oscuras. Lo que sí que hará será ayudar a los protagonistas, hablándoles desde el siguiente punto de control, para así guiarlos. Esta charla/guía recalcará la locura que, poco a poco, se va apoderando del personaje.
 
 #### Capítulo 9
-_-historia del capítulo 9-_
+[CINEMÁTICA] El dr. saca de una fuente a los dos niños, riendo y diciendo que lo ha conseguido. Les repite que lo que las brujas querían era frenar al demonio, que usaba la enfermedad para robar la energía a la gente. Les cuenta que las brujas al menos completaron parte del ritual y dejaron un cuchillo que no mataría al demonio, pero lo conseguiría contener. Rápidamente corre en dirección al castillo, riendo y sin preocuparse por los niños [FIN]
+
+Tras avanzar por la parte rica de la ciudad, perseguidos por doctores de la plaga de aspecto siniestro, encuentran el castillo con la puerta de la entrada rota. El demonio del tutorial los estará persiguiendo, y no podrán esconderse si les ve. Para huir del mismo deberán introducirse por huecos (ventanas, barricadas…) por los que no pueda pasar. Sin embargo será mucho más rápido que cualquier otro enemigo, y la cordura de los niños bajará muy rápido a su lado. Esta no se recuperará durante las conversaciones en las “zonas seguras” con el dr. Tras una pelea/puzzle/huida, saltará una cinemática.
+
+[CINEMÁTICA] El dr, escondido en las sombras, consigue apuñalar al demonio mientras perseguía a los chicos. Poco después, se ríe y empieza a afirmar ser un “nuevo Mesías” mientras ataca a los niños [FIN]
+
 #### Capítulo 10
 _-historia del capítulo 10-_
 
