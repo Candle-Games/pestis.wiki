@@ -158,10 +158,13 @@ Capítulo que transcurre dentro de las cuevas, y donde todos los monstruos será
 
 En este capítulo, los niños tendrán que subir una colina (bosque en la superficie, con hellhounds y cuervos, y brujas en algunas cuevas dentro de la montaña). Cuando lleguen a la cima de la colina deberán detener, junto al Plague Dr, un ritual en el que las brujas están sacrificando al resto de niños (De fondo, puede observarse un pilar de luz que surge del castillo). Tras interrumpirlo (realmente los niños solo distraerán a las brujas mientras el Plague Dr. atacará a las que realizan el ritual), estas mueren, siendo arrastradas bajo tierra.
 
-[CINEMÁTICA] El Plague Dr. se derrumba, en shock, ya que no ha logrado salvar a prácticamente nadie. A estas alturas está sangrando por varias heridas. Los niños vuelven a la casa del pueblo, siguiendo las órdenes del abatido Plague Dr. Tras irse los niños, este se levanta con mucho esfuerzo y se pone a investigar para qué servía el ritual en un libro que leía una de las brujas en el ritual (desde este plano se verá una daga que sostenía una de las brujas)]
+[CINEMÁTICA] El Plague Dr. se derrumba, en shock, ya que no ha logrado salvar a prácticamente nadie. A estas alturas está sangrando por varias heridas. Los niños vuelven a la casa del pueblo, siguiendo las órdenes del abatido Plague Dr. Tras irse los niños, este se levanta con mucho esfuerzo y se pone a investigar para qué servía el ritual en un libro que leía una de las brujas en el ritual (desde este plano se verá una daga que sostenía una de las brujas)[FIN]
 
 #### Capítulo 7
-_-historia del capítulo 7-_
+[CINEMÁTICA] El Plague Dr. llega a la casa donde encuentra a los niños llorando. Sonríe (de forma siniestra) y les dice que el ritual de las brujas era para encerrar al demonio, y tras reír, les dice que vayan marchando para la ciudad, que él se adelanta. Añade finalmente que seguramente vayan más monstruos a la zona, así que deberían seguirlo de cerca. Tras lo cual sale corriendo en dirección a la ciudad [FIN]
+
+Vuelta por las cuevas a la ciudad, aunque ahora los döpplegangers se convierten en los monstruos que han visto hasta el momento (salvo el demonio). Tras salir, avanzan por el bosque hasta que el dr. les hace unas señas en cierto punto del bosque. Les dice, con una extraña risa, que es más seguro avanzar por los desagües de la parte rica de la ciudad, ya que seguramente hayan cerrado las calles que comunican la parte rica de la ciudad con las afueras. Acto seguido, se va corriendo por las alcantarillas.
+
 #### Capítulo 8
 _-historia del capítulo 8-_
 #### Capítulo 9
