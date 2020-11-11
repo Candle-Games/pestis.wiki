@@ -166,7 +166,8 @@ En este capítulo, los niños tendrán que subir una colina (bosque en la superf
 Vuelta por las cuevas a la ciudad, aunque ahora los döpplegangers se convierten en los monstruos que han visto hasta el momento (salvo el demonio). Tras salir, avanzan por el bosque hasta que el dr. les hace unas señas en cierto punto del bosque. Les dice, con una extraña risa, que es más seguro avanzar por los desagües de la parte rica de la ciudad, ya que seguramente hayan cerrado las calles que comunican la parte rica de la ciudad con las afueras. Acto seguido, se va corriendo por las alcantarillas.
 
 #### Capítulo 8
-_-historia del capítulo 8-_
+Los niños atraviesan las alcantarillas, donde una enorme cantidad de zombies (los que sobrevivieron a la peste negra, según les dice el Plague Dr.) les empieza a perseguir. No son especialmente rápidos, pero son muchos, y muy sensibles a la luz. En este nivel, habrá una única charla con el dr. aunque no aliviará el nivel de miedo, y el jugador necesitará estar mucho tiempo a oscuras. Lo que sí que hará será ayudar a los protagonistas, hablándoles desde el siguiente punto de control, para así guiarlos. Esta charla/guía recalcará la locura que, poco a poco, se va apoderando del personaje.
+
 #### Capítulo 9
 _-historia del capítulo 9-_
 #### Capítulo 10
