@@ -462,12 +462,77 @@ _-TemaDelNivel2: RELLENAR CUANDO ESTÉ.
 
 Además de las músicas ambientales también se ha realizado un tema para situaciones de persecución con los enemigos. Este tema se titula "Run... or die" y se trata de una progresión frenética tocada por instrumentos de cuerda que van subiendo y bajando las notas con una percusión metálica de fondo. El tema tiene como objetivo hacer sentir al jugador que está en peligro y hacerle entender que tiene que huir del enemigo. Por otro lado, "Run... or die" aparece dentro del juego como música dinámica, es decir, el tema seguirá tocando la progresión de tensión mientras el jugador este huyendo del enemigo en busca de un escondite que lo ponga a salvo, en el momento en el que lo encuentre y se esconda en él durante unos segundos, el tema finalizará y dará paso a la música ambiental del nivel correspondiente.
 
-### Incluir Musica
+### Incluir música
 
 Se ha incluido en la carpeta music un archivo .json para indicar la música que se debe añadir al juego y la manera, para ello en el apartado "music" se encuentra un array con todos los sonidos que existen en el juego donde se pueden encontrar dos tipos:
-1. Música que solo tiene un archivo a reproducir
 
+-Música que solo tiene un archivo a reproducir que poseen los siguientes campos:
+ - **id:** Indica cual va a ser el identificador de ese sonido
+ - **file:** Indica el nombre del fichero de música que se debe cargar en el juego
+ - **entry:** (Campo no obligatorio) En el caso de que antes de ejecutar ese sonido se deba reproducir otro antes, indicar el id de ese sonido
 
+Un ejemplo de este fichero de un sonido sería:
+
+```
+{
+  "music": [
+    {
+      "id": "desolation",
+      "file": "desolation.ogg",
+      "entry": "desolation-init"
+    },
+    {
+      "id": "desolation-init",
+      "file": "desolation-init.ogg"
+    }
+  ]
+}
+```
+-Música que se divide en fragmentos para reproducirse en un cierto orden que poseen los siguientes campos:
+ - **id:** Indica el identificador de ese grupo de sonidos
+ - **prefix:** Indica el prefijo común del archivo de carga de esos sonidos
+ - **extension:** Indica la extensión del archivo
+ - **first:** Indica el primer número a cargar
+ - **last:** Indica el último número a cargar
+ - **padding:** relleno numérico
+ - **sequence:** (Campo no obligatorio) Objeto que contiene el apartado **start** que indica la secuencia que se debe reproducir antes de que comience el loop y el apartado **loop** que indica la secuencia de ese loop
+ - **transition:** (Campo no obligatorio) Indica el id del sonido que se deberá reproducir cuando finalice su reproducción
+
+Un ejemplo de este fichero de sonido sería:
+
+```
+{
+  "music": [
+    {
+      "id": "run-or-die",
+      "prefix": "run-or-die-",
+      "extension": ".ogg",
+      "first": 1,
+      "last": 6,
+      "padding": 4,
+      "sequence": {
+        "start": "1,2",
+        "loop": "3,4,5,6,5,3,4,5,6,3,5,4,6"
+      },
+      "transition": "run-or-die-transition"
+    }
+  ]
+}
+```
+
+También se ha incluido el apartado "scenes" para indicar cual es el música de fondo que se deberá reproducir, para ello se debe añadir un objeto por cada escena, cuyo nombre debe coincidir con la clave de cada escena con un atributo background con el "id" de esa música de fondo
+
+Un ejemplo de este fichero de sonido sería:
+
+```
+{
+  "scenes": {
+    "MainMenu": {
+      "background": "black-plague"
+    }
+  }
+}
+```
 
 INCLUIR EL RESTO DE TEMAS
 
