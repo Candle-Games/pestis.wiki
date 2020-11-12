@@ -462,6 +462,13 @@ _-TemaDelNivel2: RELLENAR CUANDO ESTÉ.
 
 Además de las músicas ambientales también se ha realizado un tema para situaciones de persecución con los enemigos. Este tema se titula "Run... or die" y se trata de una progresión frenética tocada por instrumentos de cuerda que van subiendo y bajando las notas con una percusión metálica de fondo. El tema tiene como objetivo hacer sentir al jugador que está en peligro y hacerle entender que tiene que huir del enemigo. Por otro lado, "Run... or die" aparece dentro del juego como música dinámica, es decir, el tema seguirá tocando la progresión de tensión mientras el jugador este huyendo del enemigo en busca de un escondite que lo ponga a salvo, en el momento en el que lo encuentre y se esconda en él durante unos segundos, el tema finalizará y dará paso a la música ambiental del nivel correspondiente.
 
+### Incluir Musica
+
+Se ha incluido en la carpeta music un archivo .json para indicar la música que se debe añadir al juego y la manera, para ello en el apartado "music" se encuentra un array con todos los sonidos que existen en el juego donde se pueden encontrar dos tipos:
+1. Música que solo tiene un archivo a reproducir
+
+
+
 INCLUIR EL RESTO DE TEMAS
 
 ### Efectos de sonido
