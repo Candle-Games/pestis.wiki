@@ -454,7 +454,9 @@ Posteriormente, se hizo una prueba de estilo para poder comprobar cómo encajaba
 
 Finalmente, y después de varias versiones del mismo personaje probando diferentes estilos para el cuerpo y la cara, se optó por la siguiente versión del protagonista:
 
-(...)
+<p align="center">
+  <img src="https://github.com/Candle-Games/pestis/wiki/images/character-final.png" width="600">
+</p>
 
 Lo siguiente que se hizo, fue pasar el boceto a vectorial. Se usó Adobe Illustrator, ya que resultaba más sencillo para exportarlo a Adobe Animate, donde el personaje fue animado. Este es el personaje vectorizado:
 
@@ -476,7 +478,7 @@ _-Concepto, bocetos, beauties, animaciones, ... del enemigo 2-_
 El escenario del tutorial sería la casa del protagonista. Entro otras decisiones que se tomaron, destaca haber ajustado la altura del edificio y de sus puertas, a la media de altura de la época en la que se inspira nuestro videojuego. 
 
 <p align="center">
-  <img src="https://github.com/Candle-Games/pestis/wiki/images/pestis-tutorial-scene">
+  <img src="https://github.com/Candle-Games/pestis/wiki/images/pestis-tutorial-scene.png">
 </p>
 
 ### Mapa 1
@@ -490,11 +492,11 @@ _- Como los anteriores, para cada objeto del gameplay-_
 
 Estos son algunos de los objetos con los que el jugador puede interactuar dentro de los mapas de Pestis:
 
-Cama protagonista            |  Cama padres  | Chimenea | Silla | Cofre |
+Cama protagonista  |  Cama padres  | Chimenea | Silla | Cofre |
 :-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:
 <img src="https://github.com/Candle-Games/pestis/wiki/images/child-bed.png" width="250"/> |  <img src="https://github.com/Candle-Games/pestis/wiki/images/parents-bed.png" width="250"/> |  <img src="https://github.com/Candle-Games/pestis/wiki/images/chimney.png" width="250"/>|  <img src="https://github.com/Candle-Games/pestis/wiki/images/chair.png" width="250"/>|  <img src="https://github.com/Candle-Games/pestis/wiki/images/chest.png" width="250"/>
 
-Leña           |  Armario  | Mesilla | Abrigos | Mesa |
+Leña  |  Armario  | Mesilla | Abrigos | Mesa |
 :-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:
 <img src="https://github.com/Candle-Games/pestis/wiki/images/firewood.png" width="250"/> |  <img src="https://github.com/Candle-Games/pestis/wiki/images/closet.png" width="250"/> |  <img src="https://github.com/Candle-Games/pestis/wiki/images/sidetable.png" width="250"/>|  <img src="https://github.com/Candle-Games/pestis/wiki/images/coats.png" width="250"/>|  <img src="https://github.com/Candle-Games/pestis/wiki/images/table.png" width="250"/>
 
