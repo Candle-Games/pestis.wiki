@@ -422,9 +422,46 @@ del estado del juego, con el objetivo de que otros sistemas como el render-syste
 
 
 ## Arte visual
+
+El arte del videojuego tiene una fuerte inspiración en las ilustraciones de libros y cuadros medievales, y se ha buscado imitar este estilo. El mayor ejemplo de esto son los personajes protagonistas y sus adversarios, como se muestra a continuación:
+
 ### Personajes
 #### Protagonista 1
-_-Concepto, bocetos, beauties, animaciones, ... del personaje 1-_
+
+El primer protagonista es un niño de unos diez años. Por las mecánicas del propio videojuego, deberá tratarse de un niño asustado y en consecuencia ligeramente encorvado. Además, lleva siempre una linterna de mano con la que guiarse por los escenarios. Se buscaron referencias medievales, siguiendo con la tónica ya mencionada. Estos son algunos ejemplos:
+
+Referencia 1            |  Referencia 2
+:-------------------------:|:-------------------------:
+<img src="https://github.com/Candle-Games/pestis/wiki/images/medieval-reference-01.jpg" width="450"/> |  <img src="https://github.com/Candle-Games/pestis/wiki/images/medieval-reference-02.jpg" width="400"/>
+
+Partiendo de esta base, se empezó abocetando al personaje, siendo este el primer vistazo del protagonista:
+
+<p align="center">
+  <img src="https://github.com/Candle-Games/pestis/wiki/images/character-first-concept.png" width="4600">
+</p>
+
+Después de eso, se decidió añadirle color al personaje, con especial atención a la iluminación que tendría el juego y como afectaría al personaje:
+
+<p align="center">
+  <img src="https://github.com/Candle-Games/pestis/wiki/images/charater-first-color-test.png" width="600">
+</p>
+
+Posteriormente, se hizo una prueba de estilo para poder comprobar cómo encajaba el estilo medieval en nuestro personaje:
+
+<p align="center">
+  <img src="https://github.com/Candle-Games/pestis/wiki/images/character-style-concept.png" width="600">
+</p>
+
+Finalmente, y después de varias versiones del mismo personaje probando diferentes estilos para el cuerpo y la cara, se optó por la siguiente versión del protagonista:
+
+(...)
+
+Lo siguiente que se hizo, fue pasar el boceto a vectorial. Se usó Adobe Illustrator, ya que resultaba más sencillo para exportarlo a Adobe Animate, donde el personaje fue animado. Este es el personaje vectorizado:
+
+<p align="center">
+  <img src="https://github.com/Candle-Games/pestis/wiki/images/pc1-vectorized.png" width="600">
+</p>
+
 #### Protagonista 2
 _-Concepto, bocetos, beauties, animaciones, ... del personaje 2-_
 #### Enemigo 1
@@ -434,6 +471,14 @@ _-Concepto, bocetos, beauties, animaciones, ... del enemigo 2-_
 
 ### Escenarios/Mapas
 
+### Tutorial
+
+El escenario del tutorial sería la casa del protagonista. Entro otras decisiones que se tomaron, destaca haber ajustado la altura del edificio y de sus puertas, a la media de altura de la época en la que se inspira nuestro videojuego. 
+
+<p align="center">
+  <img src="https://github.com/Candle-Games/pestis/wiki/images/pestis-tutorial-scene">
+</p>
+
 ### Mapa 1
 _-Concepto, bocetos, diseño, ... del escenario 1-_
 
@@ -442,6 +487,16 @@ _-Concepto, bocetos, diseño, ... del escenario 1-_
 
 ### Props
 _- Como los anteriores, para cada objeto del gameplay-_
+
+Estos son algunos de los objetos con los que el jugador puede interactuar dentro de los mapas de Pestis:
+
+Cama protagonista            |  Cama padres  | Chimenea | Silla | Cofre |
+:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:
+<img src="https://github.com/Candle-Games/pestis/wiki/images/child-bed.png" width="250"/> |  <img src="https://github.com/Candle-Games/pestis/wiki/images/parents-bed.png" width="250"/> |  <img src="https://github.com/Candle-Games/pestis/wiki/images/chimney.png" width="250"/>|  <img src="https://github.com/Candle-Games/pestis/wiki/images/chair.png" width="250"/>|  <img src="https://github.com/Candle-Games/pestis/wiki/images/chest.png" width="250"/>
+
+Leña           |  Armario  | Mesilla | Abrigos | Mesa |
+:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:
+<img src="https://github.com/Candle-Games/pestis/wiki/images/firewood.png" width="250"/> |  <img src="https://github.com/Candle-Games/pestis/wiki/images/closet.png" width="250"/> |  <img src="https://github.com/Candle-Games/pestis/wiki/images/sidetable.png" width="250"/>|  <img src="https://github.com/Candle-Games/pestis/wiki/images/coats.png" width="250"/>|  <img src="https://github.com/Candle-Games/pestis/wiki/images/table.png" width="250"/>
 
 ## Arte sonoro
 
