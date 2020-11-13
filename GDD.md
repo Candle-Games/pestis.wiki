@@ -437,7 +437,7 @@ Referencia 1            |  Referencia 2
 Partiendo de esta base, se empezó abocetando al personaje, siendo este el primer vistazo del protagonista:
 
 <p align="center">
-  <img src="https://github.com/Candle-Games/pestis/wiki/images/character-first-concept.png" width="4600">
+  <img src="https://github.com/Candle-Games/pestis/wiki/images/character-first-concept.png" width="600">
 </p>
 
 Después de eso, se decidió añadirle color al personaje, con especial atención a la iluminación que tendría el juego y como afectaría al personaje:
