@@ -232,6 +232,11 @@ Daños al "miedo": 4/seg
 Radio de búsqueda: 10m
 Radio de terror: 20m
 
+####
+Los cambiaformas estarán inicialmente en su forma "caras" al cargarse cualquier nivel. Al encontrarse los jugadores a 20m o menos, y no haberlos detectado, tendrán un 10% de probabilidades cada 10s de adoptar la forma "sombra", transformándose en la forma "caras" tan pronto como detecten a los jugadores, comenzando a perseguirles.
+Cuando (a partir del nivel 1) el cambiaformas se acerque a alguna zona con muchos escondites / obstáculos, podrá adoptar la forma de "niño" para emboscar al jugador desde el escondite (dependiendo de lo rápido que se pueda implementar) / atravesar el obstáculo.
+Cuando se encuentren en zonas sin iluminación, si detectan a los jugadores, tomarán durante 5 segundos la forma "sombras", tras lo que pasarán a la forma "esqueleto".
+
 #### Demonio (Tutorial)
 Este enemigo se dedicará a bajar nuestra cordura apareciendo mirando tras las ventanas, apareciendo con una muy baja frecuencia para aumentar en gran medida el nivel de miedo. En este punto, el demonio no tendrá animación de movimiento, más allá de un posible breve parpadeo. El físico que el jugador percibirá será su cara, enormes colmillos y sus cuernos, con unos ojos amarillos que destacan sobre su cara roja.
 Cada 20 - 30 segs del juego, aparecerá en una ventana al azar de la casa, estén en la habitación los jugadores o no.
