@@ -237,6 +237,7 @@ Los cambiaformas estarán inicialmente en su forma "caras" al cargarse cualquier
 Cuando (a partir del nivel 1) el cambiaformas se acerque a alguna zona con muchos escondites / obstáculos, podrá adoptar la forma de "niño" para emboscar al jugador desde el escondite (dependiendo de lo rápido que se pueda implementar) / atravesar el obstáculo.
 Cuando se encuentren en zonas sin iluminación, si detectan a los jugadores, tomarán durante 5 segundos la forma "sombras", tras lo que pasarán a la forma "esqueleto".
 Todos los cambiaformas detectarán al jugador si se encuentran en los límites de la pantalla y miran en su dirección y no hay una pared u obstáculo de por medio (salvo en la forma "esqueleto", que podrá detectarlo desde 2m más adelante que el límite de la pantalla, y la forma "sombra" queúnicamente lo seguirá).
+Al dejar de perseguir al jugador (tras esconderse este, habrá unos 10 segundos en los que los enemigos se mantendrán cerca del escondite), los enemigos volverán a su spawnpoint, en la misma posición que al iniciarse la partida.
 
 #### Demonio (Tutorial)
 Este enemigo se dedicará a bajar nuestra cordura apareciendo mirando tras las ventanas, apareciendo con una muy baja frecuencia para aumentar en gran medida el nivel de miedo. En este punto, el demonio no tendrá animación de movimiento, más allá de un posible breve parpadeo. El físico que el jugador percibirá será su cara, enormes colmillos y sus cuernos, con unos ojos amarillos que destacan sobre su cara roja.
