@@ -234,6 +234,7 @@ Radio de terror: 20m
 
 #### Demonio (Tutorial)
 Este enemigo se dedicará a bajar nuestra cordura apareciendo mirando tras las ventanas, apareciendo con una muy baja frecuencia para aumentar en gran medida el nivel de miedo. En este punto, el demonio no tendrá animación de movimiento, más allá de un posible breve parpadeo. El físico que el jugador percibirá será su cara, enormes colmillos y sus cuernos, con unos ojos amarillos que destacan sobre su cara roja.
+Cada 20 - 30 segs del juego, aparecerá en una ventana al azar de la casa, estén en la habitación los jugadores o no.
 Altura: 250cm
 Daños al "miedo": 4/seg
 Radio de búsqueda: 10m
@@ -242,6 +243,7 @@ Radio de terror: 10m
 #### Cuervos
 Este enemigo aparecerá a lo largo de todo el juego en zonas altas o abiertas, pudiendo llegar a acumularse varios en una misma zona. Verlos o esconderse de ellos no influirá en el nivel de miedo del protagonista, pero ser atrapado por uno le subirá de forma considerable el nivel de miedo, y lo dejará quieto un breve periodo de tiempo.
 Tendrán 3 posibles formas: Un cuervo con un ojo colgando, un cuervo "normal" (sin ninguna deformidad aparente), y un cuervo con las tripas colgando. Se desplazarán volando, aunque podrán posarse en el suelo, y seguirán al jugador por grietas y puertas abiertas, pero no podrán abrirlas, volviendo a su punto de respawn en el caso de no poder alcanzar al jugador.
+Todas ellas atacarán a los jugadores, pero se saldrán de pantalla cuando se escondan los jugadores (o cuando pasen a un nivel inferior a aquel en el que se han encontrado a los jugadores)
 Altura: 80cm
 
 ### Gameplay
