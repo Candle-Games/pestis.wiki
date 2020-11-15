@@ -10,6 +10,6 @@ yarn install
 ```
 o
 ```
-npm update
+npm install
 ```
 3. Edita el código con tu editor favorito!
