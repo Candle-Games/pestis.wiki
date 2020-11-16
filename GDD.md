@@ -641,13 +641,13 @@ _-Esquema/diagrama de navegación-_
 
 #### Pantalla Menu principal
 _- Bocetos, diseños, versiones desktop y movil -_
-
+![](https://i.gyazo.com/2c22ab4ef999d349ff97f239129b7c43.png)
 #### Pantalla de configuración
 _- Bocetos, diseños, versiones desktop y movil -_
-
+![](https://i.gyazo.com/3a55702990d2eebcd16c8d974b4ffb1a.png)
 #### Pantalla de Créditos
 _- Bocetos, diseños, versiones desktop y movil -_
-
+![](https://i.gyazo.com/9f4ae119b6c07acffcf436c4db5f913c.jpg)
 ### Esquemas de control
 _- Esquemas de control en movil y desktop-_
-
+![](https://i.gyazo.com/03ee604e08f60c26b49f5dc4e29e585d.png)
