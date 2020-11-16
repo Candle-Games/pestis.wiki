@@ -303,6 +303,9 @@ Los enemigos poseerán distintos límites de visión para detectar al jugador, a
   - **ACTION1**: interactuar con objetos
   - **ACTION2**: correr
   - **ACTION3**: comms (menú de comunicaciones)
+
+En el juego, aparecerá un mensaje al poder interactuar con algún objeto, en el que señale la tecla para interactuar. (Por ejemplo, al acercarnos a una escalera, mostrará "Bajar escalera [S]")
+
 - Controles del juego
   - **ESC**: menú en juego / pausa
 
