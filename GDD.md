@@ -254,12 +254,7 @@ Altura: 80cm
 
 ### Gameplay
 _-aqui van todas las mecanicas del juego-_
-#### **Multijugador: Comunicaciones**
-En el modo multijugador, los jugadores dispondrán de una serie de gestos con el fin de comunicarse y avisar al otro jugador de peligros:
-* **Cuidado!** avisará de algún peligro cercano
-* **Ayuda!** avisará de que el jugador se encuentra en problemas con algún monstruo
-* **Yo haré de cebo!** avisará de que el jugador intentará atraer la atención de algún enemigo para que su compañero resuelva algún puzle
-* **Ven!** avisará de que el jugador necesita que el otro jugador vaya a su posición
+
 #### **Multijugador: Inventario**
 En el modo multijugador, los jugadores dispondrán de un inventario compartido, de tal forma que lo que recoja cualquiera de los jugadores podrá ser utilizado por cualquiera de ellos, de forma que se eviten problemas con los objetos clave en los puzles
 #### **Interacciones con el entorno: Luces**
