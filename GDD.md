@@ -92,7 +92,6 @@ En ella, nos meteremos en la piel de un par de niños que se ven forzados a esca
 ### Resumen de las mecánicas base
 
 * **Escondite**: Ciertas zonas del escenario permitirán al jugador esconderse del monstruo de la zona en la que se encuentre. De esta forma, deberá encontrar una forma de avanzar poco a poco, y siempre buscando escondites para evitar perder.
-* **Chat por señales**: Habrá, a modo de única forma de comunicación, 4 o 5 “gestos”, como “avanza”, “cuidado”, “me sigue el monstruo” ...
 * **Linterna del Miedo**: Indica el nivel de “cordura” (al ser un niño, nivel de “miedo”). Según se vaya llenando, el audio comenzará a engañarnos, sonando el monstruo en zonas en las que no está, pudiendo llevar al jugador en dirección al “monstruo”. Con el Miedo al máximo, el niño no podrá correr, y habrá una posibilidad de que se asuste y grite si se encuentra escondido.
 * **Iluminación**: Algunos enemigos pueden ver la luz de la linterna mejor que al propio jugador, de tal forma que el jugador se verá obligado a ir a oscuras en tramos del juego cercanos al monstruo.
 * **Muertes**: Cada vez que el jugador muera, habrá un temporizador variable que el jugador no verá, tras lo cual aparecerá un screamer de algún tipo.
