@@ -347,6 +347,7 @@ En principio una capa de objetos.
 | Éscondite | hideout |  | Lugar donde el personaje puede esconderse |
 | Spawn points | spawnpoint | spawn_object |  Punto de inicio en la escena para los personajes, enemimgos, ... |
 | Puntos de luz | light | light_on | Punto de luz en la escena. |
+| Llaves | key | door (id de la puerta) | las llaves
 
 - Propiedades de los objetos:
   - **Type**: (string, incluida):
