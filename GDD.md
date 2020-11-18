@@ -363,6 +363,7 @@ En principio una capa de objetos.
     - exit: llegada al final del mapa
   - **level**: (int, custom) Nivel sobre el suelo, 0 es el nivel base. Todos los objetos en el mismo nivel (incluido el suelo) tendrán el mismo valor en esta propiedad.
   - **spawn_object**: (string, custom) Id del personaje a situar en el spawn point.
+  - **object_type**: (string, custom) tipo de objeto a spawnear. (playercharacter, enemy, doctor...)
   - **opened**: (bool, custom) Si la puerta está abierta o no.
   - **light_on**: (bool, custom) Si la luz está encendida o no.
   - **to_scene**: (string, custom). la escena a la que se pasa.
