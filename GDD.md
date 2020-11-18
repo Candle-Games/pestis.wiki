@@ -347,7 +347,8 @@ En principio una capa de objetos.
 | Éscondite | hideout |  | Lugar donde el personaje puede esconderse |
 | Spawn points | spawnpoint | spawn_object |  Punto de inicio en la escena para los personajes, enemimgos, ... |
 | Puntos de luz | light | light_on | Punto de luz en la escena. |
-| Llaves | key |  | las llaves
+| Llaves | key |  | las llaves |
+| Salida | exit | to_scene | salida del nivel |
 
 - Propiedades de los objetos:
   - **Type**: (string, incluida):
@@ -359,10 +360,12 @@ En principio una capa de objetos.
     - stairs_top: área para descender de nivel, normalmente el comienzo de una escalera
     - stairs_bottom: área para ascender de nivel, normalmente el comienzo de una escalera
     - light: punto de luz
+    - exit: llegada al final del mapa
   - **level**: (int, custom) Nivel sobre el suelo, 0 es el nivel base. Todos los objetos en el mismo nivel (incluido el suelo) tendrán el mismo valor en esta propiedad.
   - **spawn_object**: (string, custom) Id del personaje a situar en el spawn point.
   - **opened**: (bool, custom) Si la puerta está abierta o no.
   - **light_on**: (bool, custom) Si la luz está encendida o no.
+  - **to_scene**: (string, custom). la escena a la que se pasa.
 
 [[https://github.com/Candle-Games/pestis/wiki/images/tiled-map.png|alt=Ejemplo de mapa]]
 
