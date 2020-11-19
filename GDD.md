@@ -640,11 +640,17 @@ Además del tema principal explicado en el apartado anterior, se han realizado m
 
 Para empezar todos los niveles han tenido un tema musical ambiental distinto. El objetivo de estos temas ambientales es colocar música de fondo que le produzca una cierta inquietud al jugador y lo haga estar en alerta durante los niveles. Sin embargo, esta música ambiental no debe desviar la atención del jugador con partes melódicas complejas o pegadizas, es por ello que los temas ambientales están compuestos siguiendo un mismo esquema. Por un lado tenemos una serie de instrumentos graves tocando notas largas en bucle (de tal manera que producen una sensación de inquietud) y un instrumento más agudo (unas campanas, unas voces...) que interrumpe la calma que crea el bucle para dar algo de incertidumbre y poner al jugador en alerta. Estos temas son:
 
-_-"Home Scary Home": Es el tema del nivel de tutorial que tiene lugar en la casa de los protagonistas. El objetivo de este tema es meter al jugador dentro de la piel de los niños, que se han despertado durante la noche en su casa y están merodeando solos por ella sintiendo que no están solos ni seguros. 
-_-"Desolation": Es el tema del primer nivel, el cual tiene lugar en la ciudad en la que residen los protagonistas. Lo más destacable del tema son las voces ahogadas que se escuchan de vez en cuando, que interrumpen la calma y dan al jugador esa sensación de estar por la noche en una ciudad desolada por la peste.
-_-TemaDelNivel2: RELLENAR CUANDO ESTÉ.
+**"Home Scary Home":** Es el tema del nivel de tutorial que tiene lugar en la casa de los protagonistas. El objetivo de este tema es meter al jugador dentro de la piel de los niños, que se han despertado durante la noche en su casa y están merodeando solos por ella sintiendo que no están solos ni seguros.
+
+-**"Desolation":** Es el tema del primer nivel, el cual tiene lugar en la ciudad en la que residen los protagonistas. Lo más destacable del tema son las voces ahogadas que se escuchan de vez en cuando, que interrumpen la calma y dan al jugador esa sensación de estar por la noche en una ciudad desolada por la peste.
+
+-**"Lost Souls":** Es el tema del segundo nivel que también tiene lugar en la ciudad. Sigue una estructura similar al tema anterior.
 
 Además de las músicas ambientales también se ha realizado un tema para situaciones de persecución con los enemigos. Este tema se titula "Run... or die" y se trata de una progresión frenética tocada por instrumentos de cuerda que van subiendo y bajando las notas con una percusión metálica de fondo. El tema tiene como objetivo hacer sentir al jugador que está en peligro y hacerle entender que tiene que huir del enemigo. Por otro lado, "Run... or die" aparece dentro del juego como música dinámica, es decir, el tema seguirá tocando la progresión de tensión mientras el jugador este huyendo del enemigo en busca de un escondite que lo ponga a salvo, en el momento en el que lo encuentre y se esconda en él durante unos segundos, el tema finalizará y dará paso a la música ambiental del nivel correspondiente.
+
+Por último se ha realizado un tema para los créditos del juego, es un tema más melódico, de un tono similar a The Black Plague.
+
+Enlace a la banda sonora completa del juego: https://soundcloud.com/arodriguezmu/sets/pestis-ost
 
 ### Incluir música
 
@@ -718,10 +724,8 @@ Un ejemplo de este fichero de sonido sería:
 }
 ```
 
-INCLUIR EL RESTO DE TEMAS
-
 ### Efectos de sonido
-_-Influencias, ideas, otros efectos de sonido-_
+Se han diseñado múltiples efectos de sonido para el juego. Múltiples efectos de sonido para los enemigos, un efecto de sonido para la muerte del personaje, un efecto de sonido para coger las llaves y otro para las puertas.
 
 ## UX/UI
 
