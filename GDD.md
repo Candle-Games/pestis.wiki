@@ -255,33 +255,33 @@ Altura: 80cm
 ### Gameplay
 _-aqui van todas las mecanicas del juego-_
 
-#### **Multijugador: Inventario**
+#### Multijugador: Inventario
 En el modo multijugador, los jugadores dispondrán de un inventario compartido, de tal forma que lo que recoja cualquiera de los jugadores podrá ser utilizado por cualquiera de ellos, de forma que se eviten problemas con los objetos clave en los puzles
-#### **Interacciones con el entorno: Luces**
+#### Interacciones con el entorno: Luces
 Los jugadores podrán encender y apagar luces, que les servirán, tanto para avanzar con los puzles como para evitar ser detectados al usar la linterna (o, simplemente para ver mejor).
-#### **Interacciones con el entorno: Puertas laterales**
+#### Interacciones con el entorno: Puertas laterales
 Los jugadores podrán abrir y cerrar puertas. Cerradas, les impedirán avanzar o ver la habitación contigua, y la luz tampoco podrá iluminar a través de la puerta.
-#### **Interacciones con el entorno: Objetos clave**
+#### Interacciones con el entorno: Objetos clave
 Los jugadores podrán recoger objetos que necesiten para avanzar si interactúan con ellos. De esta forma, los guardarán en un inventario compartido, pudiendo cualquiera de ellos utilizar todos los objetos almacenados para avanzar en la historia.
-#### **Interacciones con el entorno: Puertas frontales y grietas**
+#### Interacciones con el entorno: Puertas frontales y grietas
 Los jugadores podrán interactuar con grietas y puertas para acceder a zonas a las que algunos enemigos no pueden acceder, cambiando de zona de juego (pasando al interior de una casa, una cueva...). Estas puertas estarán siempre cerradas y no dejarán pasar la luz.
-#### **Interacciones con el entorno: Lugares seguros**
+#### Interacciones con el entorno: Lugares seguros
 Los jugadores podrán restaurar el nivel de miedo cuando se encuentren con el médico de la peste (a partir del cap. 1). En esta zona no pasarán monstruos, que cesarán su persecución cuando se aproximen a estas zonas. Si ignoran el encuentro, no recuperarán su medidor de miedo, y el médico se irá.
-#### **Interacciones con el entorno: Escondites**
+#### Interacciones con el entorno: Escondites
 Los jugadores podrán agacharse cuando se encuentren al lado de objetos como cajas, armarios, mesas... De esta forma, su personaje se "esconderá" tras ellos, lo que impedirá a los enemigos localizarles. Si se encontraban en persecución, los enemigos se quedarán cerca del escondite, bajando su cordura
 
-#### **Interacciones con enemigos: Miedo**
+#### Interacciones con enemigos: Miedo
 Los jugadores jugadores, al verse expuestos a los monstruos, verán aumentar el mivel de miedo de su personaje (el nivel aumenta más rápido cuando huye que cuando se esconde cerca de un enemigo, y a su vez, cuando se esconde cerca de un enemigo aumenta más que en la oscuridad).
 
 Cada segundo que el jugador se encuentre bajo los efectos de **miedo** de un enemigo, aumentará 2X su nivel de miedo (X está especificado en la sección del enemigo en cuestión de este GDD) si se encuentra en el "radio de búsqueda" de un enemigo (X si se encuentra escondido), mientras que aumentará 1.5 X si se encuentra huyendo, y 0.25 si se encuentra en el "radio de terror" del enemigo.
 
 Cada jugador solo podrá sufrir UN efecto de miedo a la vez, es decir, si se encuentra escondiéndose de un enemigo que le causa 1 de miedo cada segundo, y bajo el "radio de terror" de un enemigo que le causa 2 de miedo por segundo, se tiene en cuenta únicamente el segundo (recibiendo 2 de daño por segundo).
 
-#### **Interacciones con enemigos: Sonido**
+#### Interacciones con enemigos: Sonido
 Los jugadores jugadores podrán escuchar a todos los enemigos, que harán distintos tipos de sonidos (en función del monstruo), lo que le indicará al jugador cuándo debe esconderse.
-#### **Interacciones con enemigos: Linterna del Miedo**
+#### Interacciones con enemigos: Linterna del Miedo
 Los jugadores jugadores poseen un nivel de Miedo, que indicará la Linterna del Miedo, iluminando cada vez menos. Sin embargo, ese no es el único efecto de que aumente el nivel del Miedo. Si el jugador tiene el nivel de miedo suficientemente alto, escuchará a los enemigos en sitios en los que no están (hay una pequeña posibilidad de que grite aleatoriamente si se acerca al límite), y si llega al límite, recuperará algo del nivel quedándose inmediatamente quieto.
-#### **Interacciones con enemigos: Tiempo de Reacción**
+#### Interacciones con enemigos: Tiempo de Reacción
 Los enemigos poseerán distintos límites de visión para detectar al jugador, así como tiempos de reacción una vez han visto al jugador.
 
 
