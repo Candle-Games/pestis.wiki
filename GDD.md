@@ -506,8 +506,8 @@ Lo siguiente que se hizo, fue pasar el boceto a vectorial. Se usó Adobe Illustr
 
 #### Protagonista 2
 _-Concepto, bocetos, beauties, animaciones, ... del personaje 2-_
-#### Enemigo 1
-_-Concepto, bocetos, beauties, animaciones, ... del enemigo 1-_
+#### Demonio
+_(![Demonio](https://gyazo.com/aafde8b71f73256afc021abb6bb0bdf9.png)_
 #### Enemigo 2
 _-Concepto, bocetos, beauties, animaciones, ... del enemigo 2-_
 
