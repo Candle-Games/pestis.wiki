@@ -734,17 +734,39 @@ _-Esquema/diagrama de navegación-_
 
 ### Pantallas e interfaces de usuario
 
-#### Boot/splash screens
+### Pantalla Menu principal
 
-#### Pantalla Menu principal
-_- Bocetos, diseños, versiones desktop y movil -_
-![](https://i.gyazo.com/2c22ab4ef999d349ff97f239129b7c43.png)
-#### Pantalla de configuración
-_- Bocetos, diseños, versiones desktop y movil -_
-![](https://i.gyazo.com/3a55702990d2eebcd16c8d974b4ffb1a.png)
-#### Pantalla de Créditos
-_- Bocetos, diseños, versiones desktop y movil -_
-![](https://i.gyazo.com/9f4ae119b6c07acffcf436c4db5f913c.jpg)
+<p align="center">
+  <img src="https://github.com/Candle-Games/pestis/wiki/images/mainmenu.jpeg" width="600">
+</p>
+### Pantalla de configuración
+
+<p align="center">
+  <img src="https://github.com/Candle-Games/pestis/wiki/images/optionsmenu.jpeg" width="600">
+</p>
+### Pantalla de Créditos
+
+<p align="center">
+  <img src="https://github.com/Candle-Games/pestis/wiki/images/creditsmenu.jpeg" width="600">
+</p>
+
+### Pantalla de Pausa
+
+<p align="center">
+  <img src="https://github.com/Candle-Games/pestis/wiki/images/ingamepause.jpeg" width="600">
+</p>
+
+### Pantalla de Partidas guardadas
+
+
+<p align="center">
+  <img src="https://github.com/Candle-Games/pestis/wiki/images/savedgamesmenu.jpeg" width="600">
+</p>
+
+<p align="center">
+  <img src="https://github.com/Candle-Games/pestis/wiki/images/savedmenu.jpeg" width="600">
+</p>
+
 ### Esquemas de control
 _- Esquemas de control en movil y desktop-_
 ![](https://i.gyazo.com/03ee604e08f60c26b49f5dc4e29e585d.png)
