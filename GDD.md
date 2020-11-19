@@ -113,8 +113,33 @@ https://pompasaur.itch.io/gnarled-hag
 https://store.steampowered.com/app/1224020/Creepy_Tale/
 
 ## Modelo de negocio y formas de monetización
+El juego esta planteado para un publico joven, PEGI 12, debido a las escenas con cierta
+violencia de fantasía y sonidos y situaciones de terror. [FUENTE](https://pegi.info/es/node/59)
 
-El juego final constará de diez episodios, de los cuales, los dos primeros (y el tutorial) se podrán descargar gratis. Sin embargo, se deberán comprar el resto de episodios (por separado o en packs), de forma parecida a los juegos de Telltale.
+gracias a que su primer capítulo será gratuito, consideramos que el juego
+también será atrayente para este público joven. Las próximas entregas
+serían de pago, haciendo que sea un producto cómodo de adquirir y consumir.
+
+Tenemos planteado añadir bastantes métodos de monetización, los cuales incluyen
+paquetes de capítulos como suscripción a nuestro "Pestis Pass", el cual permitirá
+adquirir los episodios futuros con un ligero descuento.
+nuestra tienda tendrá una moneda virtual llamada "Candle Coin", que permitirá a
+los compradores adquirir nuestros productos de forma más cómoda, así como
+utilizarlas para apoyar futuros proyectos.
+
+Ofreceríamos Skins de personajes, para modificar visualmente nuestra
+experiencia, y personalizar a nuestros jugadores. 
+En un futuro implementaremos herramientas de desarrollo para contribuidores
+con una licencia para desarrollar mapas e historias nuevas para nuestro
+juego Pestis.
+También tenemos una edición especial para los mecenas tempranos que 
+incluiría el álbum de arte conceptual así como la banda sonora del juego.
+Tendremos a disposición del publico un "Hall de la fama" donde en las redes
+sociales mostraremos a los principales mecenas dependiendo del rango.
+
+Para obtener financiación para el juego usaremos plataformas de crowdfunding.
+Dependiendo del rango que se obtenga, los mecenas tendrán diferentes ventajas,
+como libros de historia, ilustraciones personalizadas, bundles de cosméticos, etc.
 
 ## Historia y Gameplay
 
