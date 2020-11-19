@@ -60,8 +60,9 @@
   - [Personajes](#personajes-1)
     - [Protagonista 1](#protagonista-1)
     - [Protagonista 2](#protagonista-2-1)
-    - [Enemigo 1](#enemigo-1)
-    - [Enemigo 2](#enemigo-2)
+    - [Cuervo](#cuervo)
+    - [Demonio](#demonio)
+    - [Criatura Cambiaformas](#criatura-cambiaformas)
   - [Escenarios/Mapas](#escenariosmapas)
   - [Mapa 1](#mapa-1)
   - [Mapa 2](#mapa-2)
@@ -549,12 +550,12 @@ Este cuervo está basado en las pinturas medievales de pájaros en manuscritos.
 El segundo enemigo es el demonio, basado en la representación de un demonio en la pintura medieval.
 
 <p align="center">
-<img src="https://gyazo.com/ec738437ed285f3759fc8840ad8e891f.png">
+<img src="https://gyazo.com/ec738437ed285f3759fc8840ad8e891f.jpg">
 
 <img src="https://gyazo.com/aafde8b71f73256afc021abb6bb0bdf9.png">
 </p>
 
-#### Cambiaformas
+#### Criatura Cambiaformas
 Por último, el cambiaformas. Está basado en Agramón, el demonio del miedo. No hay mucha documentación de este demonio pero suele representarse como una sombra que se convierte en el mayor miedo de quien lo vea. Se empezó con varios bocetos de su forma.
 
 <p align="center">
