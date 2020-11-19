@@ -532,17 +532,39 @@ Lo siguiente que se hizo, fue pasar el boceto a vectorial. Se usó Adobe Illustr
 #### Protagonista 2
 _-Concepto, bocetos, beauties, animaciones, ... del personaje 2-_
 #### Cuervo
+
+El primer enemigo es un cuervo que ha mutado debido a la peste. Por culpa de esta, le cuelgan los ojos pero aún así es capaz de rastrear a los pobres niños desvalidos a través de su olfato.
+Este cuervo está basado en las pinturas medievales de pájaros en manuscritos.
+<p align="center">
+
 _![Cuervo_Referencia](https://gyazo.com/ca6476de08f29bac5ef8a09f306c1b9e.png) 
+
 ![Cuervo_Final](https://gyazo.com/1435439e8d6e5647cbefdab8aee237fc.png)_
+</p>
 #### Demonio
-_![Demonio_Original](https://gyazo.com/bfbfa5020f73da66ff3a8a8923852b3f.png)
-(![Demonio](https://gyazo.com/aafde8b71f73256afc021abb6bb0bdf9.png)_
+El segundo enemigo es el demonio, basado en la representación de un demonio en la pintura medieval.
+<p align="center">
+_(![Demonio_Original](https://gyazo.com/ec738437ed285f3759fc8840ad8e891f.png))
+
+![Demonio](https://gyazo.com/aafde8b71f73256afc021abb6bb0bdf9.png)_
+</p>
+
 #### Cambiaformas
+Por último, el cambiaformas. Está basado en Agramón, el demonio del miedo. No hay mucha documentación de este demonio pero suele representarse como una sombra que se convierte en el mayor miedo de quien lo vea. Se empezó con varios bocetos de su forma.
+
 _![Cambiaformas_Boceto](https://gyazo.com/c7d9361b3f2dffcfb9ed30520875764d.png)
+
+Acabando siendo el elegido este:
+
 ![Cambiaformas_Sombra](https://gyazo.com/8a9ae611323f911f98902f0a45d7c09e.png)
+
+Más tarde se decidió que tendría 3 formas: cara, niño y esqueleto
+
+![Cambiaformas_Caras](https://gyazo.com/08e8b9dc19f21e18478e11d43155dee1.png)
+
 ![Cambiaformas niño](https://gyazo.com/699860a729c507d83aa7078fc64de138.png)
+
 ![Cambiaformas_Esqueleto](https://gyazo.com/4ddde43f6d031a7bd3459fe7ddef5922.png)
-![Cambiaformas_Caras](https://gyazo.com/08e8b9dc19f21e18478e11d43155dee1)
 _
 
 ### Escenarios/Mapas
