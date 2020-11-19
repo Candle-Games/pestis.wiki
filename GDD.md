@@ -127,6 +127,8 @@ Dos niños deberán escapar de una ciudad asolada por la peste negra, ayudados p
 
 Un niño pregunta que qué era lo de la ventana, y el otro le responde que deberían ir a comprobar si sus padres están bien. Se libera el movimiento y deberán recoger las linternas de la planta baja para ir a la habitación de sus padres, ya que ya es de noche. Tras llegar a la habitación de sus padres, se escucha un gruñido, y se tienen que esconder en 5 seg. Aparece el *cambiaformas* y mata a los padres en una cinemática. Los niños deberán esquivarlo por toda la casa para salir de la misma.
 
+![](https://i.gyazo.com/c91b6c3796209d24d76a8cd9fdbd5f85.png)
+
 #### Capítulo 1
 [CINEMÁTICA] Los niños se encuentran corriendo, y la silueta de un médico de la peste les chista desde un callejón. Al acercarse se ve un grupo de niños escondidos. El médico / narrador les dice que está reuniendo niños para ayudarlos a escapar. Les avisa de que va a ir esperándolos en ciertos lugares para calmarlos y darles indicaciones. También les dice que la puerta de la muralla más próxima se encuentra yendo hacia el *Este* (derecha). Según se están yendo, la última escena muestra a un cambiaformas en su forma de "Sombra" al final del callejón [FIN]
 
