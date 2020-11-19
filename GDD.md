@@ -530,8 +530,18 @@ Lo siguiente que se hizo, fue pasar el boceto a vectorial. Se usó Adobe Illustr
   <img src="https://github.com/Candle-Games/pestis/wiki/images/pc1-vectorized.png" width="600">
 </p>
 
-#### Protagonista 2
-_-Concepto, bocetos, beauties, animaciones, ... del personaje 2-_
+#### Doctor Plaga
+
+En un inicio, se pensó en que el personaje llevase una linterna al igual que el jugador, pero al final se decidió que llevase un bastón que indicase su profesión.
+
+<p align="center">
+  <img src="https://github.com/Candle-Games/pestis/wiki/images/PlagueDr.png" width="600">
+</p>
+
+<p align="center">
+  <img src="https://github.com/Candle-Games/pestis/wiki/images/PlagueDrvectorized.png" width="600">
+</p>
+
 #### Cuervo
 
 El primer enemigo es un cuervo que ha mutado debido a la peste. Por culpa de esta, le cuelgan los ojos pero aún así es capaz de rastrear a los pobres niños desvalidos a través de su olfato.
@@ -589,10 +599,16 @@ El escenario del tutorial sería la casa del protagonista. Entro otras decisione
 </p>
 
 ### Mapa 1
-_-Concepto, bocetos, diseño, ... del escenario 1-_
+
+<p align="center">
+  <img src="https://github.com/Candle-Games/pestis/wiki/images/level1.png">
+</p>
 
 ### Mapa 2
-_-Concepto, bocetos, diseño, ... del escenario 1-_
+
+<p align="center">
+  <img src="https://github.com/Candle-Games/pestis/wiki/images/level2.png">
+</p>
 
 ### Props
 _- Como los anteriores, para cada objeto del gameplay-_
@@ -606,6 +622,10 @@ Cama protagonista  |  Cama padres  | Chimenea | Silla | Cofre |
 Leña  |  Armario  | Mesilla | Abrigos | Mesa |
 :-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:
 <img src="https://github.com/Candle-Games/pestis/wiki/images/firewood.png" width="250"/> |  <img src="https://github.com/Candle-Games/pestis/wiki/images/closet.png" width="250"/> |  <img src="https://github.com/Candle-Games/pestis/wiki/images/sidetable.png" width="250"/>|  <img src="https://github.com/Candle-Games/pestis/wiki/images/coats.png" width="250"/>|  <img src="https://github.com/Candle-Games/pestis/wiki/images/table.png" width="250"/>
+
+Mercadillo01 |  Mercadillo02  | Mercadillo03 | Mercadillo04 |
+:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|
+<img src="https://github.com/Candle-Games/pestis/wiki/images/stall01.png" width="250"/> |  <img src="https://github.com/Candle-Games/pestis/wiki/images/stall02.png" width="250"/> |  <img src="https://github.com/Candle-Games/pestis/wiki/images/stall03.png" width="250"/>|  <img src="https://github.com/Candle-Games/pestis/wiki/images/stalldrplague.png" width="250"/>| 
 
 ## Arte sonoro
 
