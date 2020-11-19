@@ -136,7 +136,7 @@ A lo largo del nivel, habrá 2 encuentros/charlas con ese médico, que esperará
 El Plague Dr. les contará a los jugadores que aún no sabe qué quiere el demonio que ha entrado en la ciudad, pero que de ninguna forma va a permitir que este atrape a los niños, diciendo que "Al menos, salvará eso..."
 En una segunda zona segura, hablará de que perdió unas notas sobre una investigación acerca de criaturas peligrosas que vivían cerca a lo largo de su última visita al bosque. Le hablará de una quimera que se encontraba cerca de un lago cercano, y de unos seres llamados doppelgänger, una tribu de caníbales que atraen gente adoptando la forma de animales y personas amistosas.
 
-![](https://i.gyazo.com/b7322a5b8521020949aae161660ade67.png)
+![](https://i.gyazo.com/1d5afcaedd7b801acf48e1b4732500dc.png)
 
 #### Capítulo 2
 El jugador se encontrará en la zona de la ciudad cercana a la muralla. en esta parte, no habrá apenas luces, y únicamente habrá una conversación entre el jugador y el Plague Dr. En esta, el médico le contará al jugador que el resto de plague drs. llevan desaparecidos desde el mediodía, y que no tiene ni idea de dónde están. Dice también que se pondrá a investigar sobre ello tras ponerlos a salvo. Al finalizar el nivel, inicia una cinemática.
