@@ -139,6 +139,8 @@ El jugador se encontrará en la zona de la ciudad cercana a la muralla. en esta 
 
 [CINEMÁTICA] El plague dr. se encuentra en la puerta abierta, mientras un grupo de niños va saliendo, cuando aparece el demonio del tutorial aparece desde detrás de una esquina, y el plague dr. acciona el mecanismo que abría la puerta para que baje ahora, tras lo cual lo rompe. La última imagen muestra al plague dr. huyendo con unos cuantos niños mientras la puerta se encuentra ya medio cerrada, con el demonio y unos cuantos niños detrás [FIN]
 
+![](https://gyazo.com/3b7b46c188c2e530abd3c4865d0cc089)
+
 #### Capítulo 3
 [CINEMÁTICA] El plague dr. se encuentra cabizbajo. A su alrededor hay unos pocos niños (entre ellos los protagonistas). Les informa de un pueblo cercano en el que deberían poder refugiarse, y que él irá investigando por el bosque, ya que hay ciertos rumores que ha oído y no le gustan mucho [FIN]
 
